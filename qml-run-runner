@@ -1,0 +1,11 @@
+#!/bin/sh
+# qml-run-runner — like qml-run, but lets the app read the recorder's status
+# file and write its command file through XMLHttpRequest, and works when
+# launched outside a user session.
+export QT_QPA_PLATFORM=wayland
+export QML_XHR_ALLOW_FILE_READ=1
+export QML_XHR_ALLOW_FILE_WRITE=1
+[ -n "$XDG_RUNTIME_DIR" ] || export XDG_RUNTIME_DIR=/run/user/1000
+[ -n "$DBUS_SESSION_BUS_ADDRESS" ] || \
+    export DBUS_SESSION_BUS_ADDRESS="unix:path=$XDG_RUNTIME_DIR/bus"
+exec /usr/bin/qml "$1"

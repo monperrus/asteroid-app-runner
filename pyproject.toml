@@ -1,0 +1,20 @@
+# Tooling configuration only. Nothing here is packaged: run-recorder.py is
+# copied onto the watch by install-runner.sh and run-stats.py is a standalone
+# host script, both stdlib-only by design (the watch has no pip).
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+# The watch (AsteroidOS nightly) ships Python 3.13; 3.10 is a deliberate floor
+# so the same files still run on an older host.
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true

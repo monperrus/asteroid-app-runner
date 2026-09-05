@@ -1,0 +1,13 @@
+# Recorded runs pulled off the watch: real GPS traces are personal data, they
+# do not belong in a public repository.
+data/
+*.jsonl
+!tests/fixtures/*.jsonl
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/

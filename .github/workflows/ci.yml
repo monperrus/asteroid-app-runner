@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest pytest-cov ruff mypy
+      - run: ruff check .
+      - run: mypy run-recorder.py run-stats.py
+      - run: pytest --cov=. --cov-report=term-missing
+
+  shell:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y shellcheck
+      # Info-level notes are style opinions on deliberate `A && B || C` idioms.
+      - run: shellcheck --severity=warning ./*.sh qml-run-runner
+
+  units:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # systemd-analyze verify catches typos in the unit files, which are
+      # otherwise only discovered on the watch. The ExecStart= binaries live on
+      # the watch, so its complaint about those is the expected state here.
+      - name: verify the unit files
+        run: |
+          systemd-analyze verify --user \
+            ./run-recorder.service ./run-control.service ./run-control.path 2>&1 \
+            | grep -v 'is not executable' > problems.txt || true
+          cat problems.txt
+          [ ! -s problems.txt ]

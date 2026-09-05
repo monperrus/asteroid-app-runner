@@ -1,0 +1,226 @@
+# Runner — a running app for AsteroidOS
+
+A GPS + heart-rate running app for [AsteroidOS](https://asteroidos.org),
+developed on a **Huawei Watch 2** (`sawfish`, 390×390 round screen, Qt 6).
+It shows pace, distance, time and live heart rate while you run, and records
+every run to the watch as JSON Lines.
+
+<img src="doc/screenshot-idle.png" width="260" alt="Runner, idle, showing pace, distance, time and the START button">
+
+The app is ~400 lines of QML plus a ~250-line Python recorder — no
+cross-compiler, no SDK, no build step. Everything is a plain file copied onto
+the watch by `install-runner.sh`.
+
+```
+      5:12          <- pace, min/km: the number you steer a run by
+     min/km
+  2.04     10:01
+   km       time
+  142 bpm
+   ( START )        <- green; STOP in red while recording
+```
+
+Nothing is recorded until START is pressed. The button is inert for the first
+700 ms so the tap that opens the tile cannot start a run by itself.
+
+## Requirements
+
+- AsteroidOS (developed against nightlies on `sawfish`), with
+  `qtdeclarative-tools` for the on-watch `/usr/bin/qml`.
+- Python 3 on the watch — stdlib only, the recorder installs no packages.
+- `sensorfw` with the `hrmsensor` plugin, for heart rate.
+- A **position publisher** writing the coordinate file described below. See
+  [Position input](#position-input) — without it a run still records heart
+  rate, but zero distance.
+- On the host: `ssh`/`scp` access to the watch (any AsteroidOS transport —
+  USB networking, WiFi, or `adb`-forwarded ssh).
+
+## Install
+
+```sh
+./install-runner.sh                     # default host ceres@192.168.0.101
+./install-runner.sh --host me@watch     # any user, any address
+./install-runner.sh --remove            # uninstall (recorded runs are kept)
+```
+
+It copies six files onto the watch, enables the units, writes a `.desktop`
+tile and restarts the launcher. Then: drawer → **Runner** → **START**.
+
+To check an install, run [`check-runner.sh`](check-runner.sh) **on the watch**
+(over ssh, `adb shell` or a serial/BLE shell). It prints one PASS/FAIL line per
+link of the chain — files, unit, session bus, both start paths, the coordinate
+file, sensorfw, a real start/stop — and finally launches the app for 5 s and
+prints any QML errors.
+
+## How it works
+
+Two device constraints shape the whole design:
+
+- **GPS needs uid 0.** A uid-1000 process on this watch gets the HAL loaded
+  and a `SESSION_BEGIN`, then zero NMEA. Position therefore comes from a root
+  service that publishes a small coordinate file, which the recorder reads.
+- **A QML app cannot spawn a process.** So recording is a systemd **user**
+  unit, and the app reaches it two independent ways (both issued on every
+  tap): `StartUnit`/`StopUnit` on systemd's session bus via `Nemo.DBus`, and
+  one word written to a command file, which a `.path` unit turns into the same
+  `systemctl` call. Starting an already-active unit is a no-op, so doing both
+  is harmless — and a run started by either path is reported by the status
+  file, which clears any error the other path raised.
+
+```
+position publisher (root)       ──►  ~/.local/share/gps-face/coords
+sensorfw hrmsensor (system bus) ──►  run-recorder (systemd user unit)
+                                        │
+                          ┌─────────────┴──────────────┐
+                          ▼                            ▼
+        ~/.local/share/runs/<stamp>.jsonl      ~/.local/share/runs/current
+                    (the trace)                  (5-line live status)
+                                                        │ polled at 1 Hz
+                                                        ▼
+                                                   runner.qml
+```
+
+Because the run belongs to the unit and not to the app, **recording continues
+when you leave the app**: back to the watchface, screen blanked, app killed —
+the trace keeps growing. Reopen the Runner tile to see the run in progress and
+to stop it (the app reads the status file on launch, so it comes back green
+with the run's real elapsed time). From a shell,
+`systemctl --user stop run-recorder.service` stops it just as cleanly.
+
+A forgotten run is capped at **6 h** (`RuntimeMaxSec=`): GPS plus the PPG
+sensor is the watch's heaviest drain. The cap sends the same SIGTERM as STOP,
+so the trace is still closed properly.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `runner.qml` | the app: pace / distance / time / bpm and the START-STOP button |
+| `run-recorder.py` | the recorder, deployed as `~/.local/bin/run-recorder` |
+| `run-recorder.service` | systemd **user** unit the app starts and stops |
+| `run-control.sh` + `.path` + `.service` | the fallback start path: a `.path` unit turns `runs/command` into a `systemctl` call, with no polling daemon |
+| `qml-run-runner` | `/usr/bin/qml` plus the XHR file permissions and XDG/D-Bus fallbacks |
+| `install-runner.sh` | host installer (`--remove` to uninstall) |
+| `check-runner.sh` | on-watch diagnostic, PASS/FAIL per link |
+| `run-stats.py` | host-side summary of a recorded trace |
+
+## Position input
+
+The recorder reads one file, rewritten by a publisher of your choice:
+
+```
+<fixed 0|1> <latitude> <longitude>
+<speed km/h or ->
+<UTC hhmmss or -> <satellites or ->
+```
+
+Default path `~/.local/share/gps-face/coords`, overridable with
+`RUNNER_COORDS`. Anything that writes those three lines works — on `sawfish`
+it is a root service scraping NMEA from the GPS HAL, since uid 1000 cannot.
+The recorder tolerates a missing, empty or half-written file: it simply
+records no position for that second.
+
+`RUNNER_RUNS_DIR` likewise moves the output directory, which is what makes the
+recorder runnable on a desktop for testing.
+
+## Data on disk
+
+Under `~/.local/share/runs/`:
+
+- **`<YYYYmmdd-HHMMSS>.jsonl`** — one run, one JSON object per line:
+  `start`, then `fix` (lat, lon, GPS speed, satellites, cumulative distance,
+  current bpm) and `hr` records, then `stop` with the totals.
+  `latest.jsonl` symlinks the most recent run.
+- **`current`** — live status, rewritten atomically every second; the app's
+  only input:
+
+```
+<running|stopped> <start unix s> <elapsed s>
+<distance m>
+<pace s/km or ->
+<bpm or ->
+<fixed 0|1> <sats or ->
+```
+
+Pull a run to the host and summarise it:
+
+```sh
+scp watch:.local/share/runs/latest.jsonl .
+./run-stats.py latest.jsonl          # --json for machine-readable output
+```
+
+```
+          started  2026-09-01T00:00:00Z
+          elapsed  10:01
+recorded distance  2.04 km
+     displacement  2034 m start→end
+     area covered  2034 m across
+             pace  4:54 min/km
+      moving time  9:59 (600 fixes ≥ 3 km/h)
+            speed  median 12.2 km/h, max 12.2 km/h
+              gps  600 fixes at 1 Hz, satellites 9
+       heart rate  147–153 bpm, mean 150.0 (720 samples)
+          verdict  movement
+```
+
+`run-stats.py` prints displacement and bounding box next to the recorded
+distance on purpose: with 1–2 satellites indoors, a watch lying still still
+accumulates several hundred metres an hour of GPS drift, and the recorder sums
+it. A summary that showed distance alone would report that as a run.
+
+## Measurement details
+
+- **Distance** — haversine between consecutive fixes, counting a step only if
+  it is ≥ 3 m (below that is receiver noise) and implies ≤ 12 m/s.
+- **Pace** — over a trailing 60 s window, not the whole run, so it reacts on
+  the wrist; `--:--` until the window holds ≥ 20 m.
+- **Heart rate** — sensorfw `local.HrmSensor` on the system bus, polled every
+  5 s through `dbus-send` so the recorder needs no Python D-Bus binding.
+  sensorfwd returns 0 during the ~10 s PPG warm-up and whenever skin contact
+  is lost; those are recorded as no reading, never as a 0 bpm sample.
+- **The clock** ticks locally from the run's start timestamp so it advances
+  smoothly at 1 Hz. If the recorder's own published elapsed time falls more
+  than 10 s behind, the app says `recorder stalled` rather than letting the
+  local clock pretend the run is healthy.
+
+With no run in progress the app shows `--:-- / 0.00 / 0:00 / -- bpm / ready`.
+It deliberately does *not* show the numbers left in the status file by an
+earlier run: a stale frozen clock reads as a broken app.
+
+## Development
+
+The app is a plain `.qml` file interpreted on the watch, so the edit loop is
+`scp` (or `adb push`) and relaunch — there is nothing to build. The Python
+parts are stdlib-only and tested on the host:
+
+```sh
+pip install pytest ruff mypy
+pytest            # unit tests, no watch needed
+ruff check .
+mypy run-recorder.py run-stats.py
+```
+
+CI runs those plus `shellcheck` and `systemd-analyze verify` on the units.
+
+Two hard-won QML notes for anyone writing an AsteroidOS app:
+
+1. **Use a fullscreen `Window` as the root**, not a bare `Application`.
+   `/usr/bin/qml` gives a bare root item its default 500×500 window; on a
+   390×390 watch that puts a bottom-anchored control ~75 px below the visible
+   area, where it is invisible *and* untappable. This looked exactly like a
+   broken D-Bus call for a long time — the taps simply never reached a handler.
+2. **Give the app one explicit, labelled button**, not a full-screen tap area:
+   the tap that launches the tile would otherwise start a run by itself, and an
+   icon-only button is easy to miss on a round screen.
+
+## Status
+
+Verified on the watch: recorder start/stop through both paths, trace and final
+`stop` record on SIGTERM, live heart-rate streaming, recording surviving the
+app being closed and resuming on reopen, and the app's own error states
+(`no fix`, `recorder stalled`). Distance and pace are still to be confirmed
+against a reference over a real outdoor run.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

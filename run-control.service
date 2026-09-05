@@ -1,0 +1,6 @@
+[Unit]
+Description=Apply a Runner start/stop command
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/run-control

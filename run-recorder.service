@@ -1,0 +1,16 @@
+[Unit]
+Description=Record a run (GPS trace + heart rate)
+After=sensorfwd.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/run-recorder
+Restart=no
+# The app stops the run with StopUnit; give the recorder time to close the
+# trace and write the final status line.
+KillSignal=SIGTERM
+TimeoutStopSec=15
+# The recorder keeps running when the app is closed (that is the point), so
+# cap a forgotten run: GPS + PPG together are the watch's heaviest drain.
+# The cap sends SIGTERM, so the trace is closed cleanly like any stop.
+RuntimeMaxSec=6h

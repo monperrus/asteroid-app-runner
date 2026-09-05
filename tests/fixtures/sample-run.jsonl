@@ -1,0 +1,722 @@
+{"type": "start", "time": 1788000000.0, "iso": "2026-09-01T00:00:00Z"}
+{"type": "fix", "time": 1788000001.0, "lat": 51.4778, "lon": -0.001451, "speed_kmh": 12.2, "sats": "9", "distance_m": 3.4, "bpm": 148}
+{"type": "fix", "time": 1788000002.0, "lat": 51.4778, "lon": -0.001402, "speed_kmh": 12.2, "sats": "9", "distance_m": 6.8, "bpm": 149}
+{"type": "fix", "time": 1788000003.0, "lat": 51.4778, "lon": -0.001353, "speed_kmh": 12.2, "sats": "9", "distance_m": 10.2, "bpm": 150}
+{"type": "fix", "time": 1788000004.0, "lat": 51.4778, "lon": -0.001304, "speed_kmh": 12.2, "sats": "9", "distance_m": 13.6, "bpm": 151}
+{"type": "fix", "time": 1788000005.0, "lat": 51.4778, "lon": -0.001255, "speed_kmh": 12.2, "sats": "9", "distance_m": 17.0, "bpm": 152}
+{"type": "hr", "time": 1788000005.0, "bpm": 152}
+{"type": "fix", "time": 1788000006.0, "lat": 51.4778, "lon": -0.001206, "speed_kmh": 12.2, "sats": "9", "distance_m": 20.4, "bpm": 153}
+{"type": "fix", "time": 1788000007.0, "lat": 51.4778, "lon": -0.001157, "speed_kmh": 12.2, "sats": "9", "distance_m": 23.8, "bpm": 147}
+{"type": "fix", "time": 1788000008.0, "lat": 51.4778, "lon": -0.001108, "speed_kmh": 12.2, "sats": "9", "distance_m": 27.2, "bpm": 148}
+{"type": "fix", "time": 1788000009.0, "lat": 51.4778, "lon": -0.001059, "speed_kmh": 12.2, "sats": "9", "distance_m": 30.6, "bpm": 149}
+{"type": "fix", "time": 1788000010.0, "lat": 51.4778, "lon": -0.00101, "speed_kmh": 12.2, "sats": "9", "distance_m": 34.0, "bpm": 150}
+{"type": "hr", "time": 1788000010.0, "bpm": 150}
+{"type": "fix", "time": 1788000011.0, "lat": 51.4778, "lon": -0.000961, "speed_kmh": 12.2, "sats": "9", "distance_m": 37.4, "bpm": 151}
+{"type": "fix", "time": 1788000012.0, "lat": 51.4778, "lon": -0.000912, "speed_kmh": 12.2, "sats": "9", "distance_m": 40.8, "bpm": 152}
+{"type": "fix", "time": 1788000013.0, "lat": 51.4778, "lon": -0.000862, "speed_kmh": 12.2, "sats": "9", "distance_m": 44.2, "bpm": 153}
+{"type": "fix", "time": 1788000014.0, "lat": 51.4778, "lon": -0.000813, "speed_kmh": 12.2, "sats": "9", "distance_m": 47.6, "bpm": 147}
+{"type": "fix", "time": 1788000015.0, "lat": 51.4778, "lon": -0.000764, "speed_kmh": 12.2, "sats": "9", "distance_m": 51.0, "bpm": 148}
+{"type": "hr", "time": 1788000015.0, "bpm": 148}
+{"type": "fix", "time": 1788000016.0, "lat": 51.4778, "lon": -0.000715, "speed_kmh": 12.2, "sats": "9", "distance_m": 54.4, "bpm": 149}
+{"type": "fix", "time": 1788000017.0, "lat": 51.4778, "lon": -0.000666, "speed_kmh": 12.2, "sats": "9", "distance_m": 57.8, "bpm": 150}
+{"type": "fix", "time": 1788000018.0, "lat": 51.4778, "lon": -0.000617, "speed_kmh": 12.2, "sats": "9", "distance_m": 61.2, "bpm": 151}
+{"type": "fix", "time": 1788000019.0, "lat": 51.4778, "lon": -0.000568, "speed_kmh": 12.2, "sats": "9", "distance_m": 64.6, "bpm": 152}
+{"type": "fix", "time": 1788000020.0, "lat": 51.4778, "lon": -0.000519, "speed_kmh": 12.2, "sats": "9", "distance_m": 68.0, "bpm": 153}
+{"type": "hr", "time": 1788000020.0, "bpm": 153}
+{"type": "fix", "time": 1788000021.0, "lat": 51.4778, "lon": -0.00047, "speed_kmh": 12.2, "sats": "9", "distance_m": 71.4, "bpm": 147}
+{"type": "fix", "time": 1788000022.0, "lat": 51.4778, "lon": -0.000421, "speed_kmh": 12.2, "sats": "9", "distance_m": 74.8, "bpm": 148}
+{"type": "fix", "time": 1788000023.0, "lat": 51.4778, "lon": -0.000372, "speed_kmh": 12.2, "sats": "9", "distance_m": 78.2, "bpm": 149}
+{"type": "fix", "time": 1788000024.0, "lat": 51.4778, "lon": -0.000323, "speed_kmh": 12.2, "sats": "9", "distance_m": 81.6, "bpm": 150}
+{"type": "fix", "time": 1788000025.0, "lat": 51.4778, "lon": -0.000274, "speed_kmh": 12.2, "sats": "9", "distance_m": 85.0, "bpm": 151}
+{"type": "hr", "time": 1788000025.0, "bpm": 151}
+{"type": "fix", "time": 1788000026.0, "lat": 51.4778, "lon": -0.000225, "speed_kmh": 12.2, "sats": "9", "distance_m": 88.4, "bpm": 152}
+{"type": "fix", "time": 1788000027.0, "lat": 51.4778, "lon": -0.000176, "speed_kmh": 12.2, "sats": "9", "distance_m": 91.8, "bpm": 153}
+{"type": "fix", "time": 1788000028.0, "lat": 51.4778, "lon": -0.000127, "speed_kmh": 12.2, "sats": "9", "distance_m": 95.2, "bpm": 147}
+{"type": "fix", "time": 1788000029.0, "lat": 51.4778, "lon": -7.8e-05, "speed_kmh": 12.2, "sats": "9", "distance_m": 98.6, "bpm": 148}
+{"type": "fix", "time": 1788000030.0, "lat": 51.4778, "lon": -2.9e-05, "speed_kmh": 12.2, "sats": "9", "distance_m": 102.0, "bpm": 149}
+{"type": "hr", "time": 1788000030.0, "bpm": 149}
+{"type": "fix", "time": 1788000031.0, "lat": 51.4778, "lon": 2e-05, "speed_kmh": 12.2, "sats": "9", "distance_m": 105.4, "bpm": 150}
+{"type": "fix", "time": 1788000032.0, "lat": 51.4778, "lon": 6.9e-05, "speed_kmh": 12.2, "sats": "9", "distance_m": 108.8, "bpm": 151}
+{"type": "fix", "time": 1788000033.0, "lat": 51.4778, "lon": 0.000118, "speed_kmh": 12.2, "sats": "9", "distance_m": 112.2, "bpm": 152}
+{"type": "fix", "time": 1788000034.0, "lat": 51.4778, "lon": 0.000167, "speed_kmh": 12.2, "sats": "9", "distance_m": 115.6, "bpm": 153}
+{"type": "fix", "time": 1788000035.0, "lat": 51.4778, "lon": 0.000216, "speed_kmh": 12.2, "sats": "9", "distance_m": 119.0, "bpm": 147}
+{"type": "hr", "time": 1788000035.0, "bpm": 147}
+{"type": "fix", "time": 1788000036.0, "lat": 51.4778, "lon": 0.000265, "speed_kmh": 12.2, "sats": "9", "distance_m": 122.4, "bpm": 148}
+{"type": "fix", "time": 1788000037.0, "lat": 51.4778, "lon": 0.000314, "speed_kmh": 12.2, "sats": "9", "distance_m": 125.8, "bpm": 149}
+{"type": "fix", "time": 1788000038.0, "lat": 51.4778, "lon": 0.000363, "speed_kmh": 12.2, "sats": "9", "distance_m": 129.2, "bpm": 150}
+{"type": "fix", "time": 1788000039.0, "lat": 51.4778, "lon": 0.000413, "speed_kmh": 12.2, "sats": "9", "distance_m": 132.6, "bpm": 151}
+{"type": "fix", "time": 1788000040.0, "lat": 51.4778, "lon": 0.000462, "speed_kmh": 12.2, "sats": "9", "distance_m": 136.0, "bpm": 152}
+{"type": "hr", "time": 1788000040.0, "bpm": 152}
+{"type": "fix", "time": 1788000041.0, "lat": 51.4778, "lon": 0.000511, "speed_kmh": 12.2, "sats": "9", "distance_m": 139.4, "bpm": 153}
+{"type": "fix", "time": 1788000042.0, "lat": 51.4778, "lon": 0.00056, "speed_kmh": 12.2, "sats": "9", "distance_m": 142.8, "bpm": 147}
+{"type": "fix", "time": 1788000043.0, "lat": 51.4778, "lon": 0.000609, "speed_kmh": 12.2, "sats": "9", "distance_m": 146.2, "bpm": 148}
+{"type": "fix", "time": 1788000044.0, "lat": 51.4778, "lon": 0.000658, "speed_kmh": 12.2, "sats": "9", "distance_m": 149.6, "bpm": 149}
+{"type": "fix", "time": 1788000045.0, "lat": 51.4778, "lon": 0.000707, "speed_kmh": 12.2, "sats": "9", "distance_m": 153.0, "bpm": 150}
+{"type": "hr", "time": 1788000045.0, "bpm": 150}
+{"type": "fix", "time": 1788000046.0, "lat": 51.4778, "lon": 0.000756, "speed_kmh": 12.2, "sats": "9", "distance_m": 156.4, "bpm": 151}
+{"type": "fix", "time": 1788000047.0, "lat": 51.4778, "lon": 0.000805, "speed_kmh": 12.2, "sats": "9", "distance_m": 159.8, "bpm": 152}
+{"type": "fix", "time": 1788000048.0, "lat": 51.4778, "lon": 0.000854, "speed_kmh": 12.2, "sats": "9", "distance_m": 163.2, "bpm": 153}
+{"type": "fix", "time": 1788000049.0, "lat": 51.4778, "lon": 0.000903, "speed_kmh": 12.2, "sats": "9", "distance_m": 166.6, "bpm": 147}
+{"type": "fix", "time": 1788000050.0, "lat": 51.4778, "lon": 0.000952, "speed_kmh": 12.2, "sats": "9", "distance_m": 170.0, "bpm": 148}
+{"type": "hr", "time": 1788000050.0, "bpm": 148}
+{"type": "fix", "time": 1788000051.0, "lat": 51.4778, "lon": 0.001001, "speed_kmh": 12.2, "sats": "9", "distance_m": 173.4, "bpm": 149}
+{"type": "fix", "time": 1788000052.0, "lat": 51.4778, "lon": 0.00105, "speed_kmh": 12.2, "sats": "9", "distance_m": 176.8, "bpm": 150}
+{"type": "fix", "time": 1788000053.0, "lat": 51.4778, "lon": 0.001099, "speed_kmh": 12.2, "sats": "9", "distance_m": 180.2, "bpm": 151}
+{"type": "fix", "time": 1788000054.0, "lat": 51.4778, "lon": 0.001148, "speed_kmh": 12.2, "sats": "9", "distance_m": 183.6, "bpm": 152}
+{"type": "fix", "time": 1788000055.0, "lat": 51.4778, "lon": 0.001197, "speed_kmh": 12.2, "sats": "9", "distance_m": 187.0, "bpm": 153}
+{"type": "hr", "time": 1788000055.0, "bpm": 153}
+{"type": "fix", "time": 1788000056.0, "lat": 51.4778, "lon": 0.001246, "speed_kmh": 12.2, "sats": "9", "distance_m": 190.4, "bpm": 147}
+{"type": "fix", "time": 1788000057.0, "lat": 51.4778, "lon": 0.001295, "speed_kmh": 12.2, "sats": "9", "distance_m": 193.8, "bpm": 148}
+{"type": "fix", "time": 1788000058.0, "lat": 51.4778, "lon": 0.001344, "speed_kmh": 12.2, "sats": "9", "distance_m": 197.2, "bpm": 149}
+{"type": "fix", "time": 1788000059.0, "lat": 51.4778, "lon": 0.001393, "speed_kmh": 12.2, "sats": "9", "distance_m": 200.6, "bpm": 150}
+{"type": "fix", "time": 1788000060.0, "lat": 51.4778, "lon": 0.001442, "speed_kmh": 12.2, "sats": "9", "distance_m": 204.0, "bpm": 151}
+{"type": "hr", "time": 1788000060.0, "bpm": 151}
+{"type": "fix", "time": 1788000061.0, "lat": 51.4778, "lon": 0.001491, "speed_kmh": 12.2, "sats": "9", "distance_m": 207.4, "bpm": 152}
+{"type": "fix", "time": 1788000062.0, "lat": 51.4778, "lon": 0.00154, "speed_kmh": 12.2, "sats": "9", "distance_m": 210.8, "bpm": 153}
+{"type": "fix", "time": 1788000063.0, "lat": 51.4778, "lon": 0.001589, "speed_kmh": 12.2, "sats": "9", "distance_m": 214.2, "bpm": 147}
+{"type": "fix", "time": 1788000064.0, "lat": 51.4778, "lon": 0.001639, "speed_kmh": 12.2, "sats": "9", "distance_m": 217.6, "bpm": 148}
+{"type": "fix", "time": 1788000065.0, "lat": 51.4778, "lon": 0.001688, "speed_kmh": 12.2, "sats": "9", "distance_m": 221.0, "bpm": 149}
+{"type": "hr", "time": 1788000065.0, "bpm": 149}
+{"type": "fix", "time": 1788000066.0, "lat": 51.4778, "lon": 0.001737, "speed_kmh": 12.2, "sats": "9", "distance_m": 224.4, "bpm": 150}
+{"type": "fix", "time": 1788000067.0, "lat": 51.4778, "lon": 0.001786, "speed_kmh": 12.2, "sats": "9", "distance_m": 227.8, "bpm": 151}
+{"type": "fix", "time": 1788000068.0, "lat": 51.4778, "lon": 0.001835, "speed_kmh": 12.2, "sats": "9", "distance_m": 231.2, "bpm": 152}
+{"type": "fix", "time": 1788000069.0, "lat": 51.4778, "lon": 0.001884, "speed_kmh": 12.2, "sats": "9", "distance_m": 234.6, "bpm": 153}
+{"type": "fix", "time": 1788000070.0, "lat": 51.4778, "lon": 0.001933, "speed_kmh": 12.2, "sats": "9", "distance_m": 238.0, "bpm": 147}
+{"type": "hr", "time": 1788000070.0, "bpm": 147}
+{"type": "fix", "time": 1788000071.0, "lat": 51.4778, "lon": 0.001982, "speed_kmh": 12.2, "sats": "9", "distance_m": 241.4, "bpm": 148}
+{"type": "fix", "time": 1788000072.0, "lat": 51.4778, "lon": 0.002031, "speed_kmh": 12.2, "sats": "9", "distance_m": 244.8, "bpm": 149}
+{"type": "fix", "time": 1788000073.0, "lat": 51.4778, "lon": 0.00208, "speed_kmh": 12.2, "sats": "9", "distance_m": 248.2, "bpm": 150}
+{"type": "fix", "time": 1788000074.0, "lat": 51.4778, "lon": 0.002129, "speed_kmh": 12.2, "sats": "9", "distance_m": 251.6, "bpm": 151}
+{"type": "fix", "time": 1788000075.0, "lat": 51.4778, "lon": 0.002178, "speed_kmh": 12.2, "sats": "9", "distance_m": 255.0, "bpm": 152}
+{"type": "hr", "time": 1788000075.0, "bpm": 152}
+{"type": "fix", "time": 1788000076.0, "lat": 51.4778, "lon": 0.002227, "speed_kmh": 12.2, "sats": "9", "distance_m": 258.4, "bpm": 153}
+{"type": "fix", "time": 1788000077.0, "lat": 51.4778, "lon": 0.002276, "speed_kmh": 12.2, "sats": "9", "distance_m": 261.8, "bpm": 147}
+{"type": "fix", "time": 1788000078.0, "lat": 51.4778, "lon": 0.002325, "speed_kmh": 12.2, "sats": "9", "distance_m": 265.2, "bpm": 148}
+{"type": "fix", "time": 1788000079.0, "lat": 51.4778, "lon": 0.002374, "speed_kmh": 12.2, "sats": "9", "distance_m": 268.6, "bpm": 149}
+{"type": "fix", "time": 1788000080.0, "lat": 51.4778, "lon": 0.002423, "speed_kmh": 12.2, "sats": "9", "distance_m": 272.0, "bpm": 150}
+{"type": "hr", "time": 1788000080.0, "bpm": 150}
+{"type": "fix", "time": 1788000081.0, "lat": 51.4778, "lon": 0.002472, "speed_kmh": 12.2, "sats": "9", "distance_m": 275.4, "bpm": 151}
+{"type": "fix", "time": 1788000082.0, "lat": 51.4778, "lon": 0.002521, "speed_kmh": 12.2, "sats": "9", "distance_m": 278.8, "bpm": 152}
+{"type": "fix", "time": 1788000083.0, "lat": 51.4778, "lon": 0.00257, "speed_kmh": 12.2, "sats": "9", "distance_m": 282.2, "bpm": 153}
+{"type": "fix", "time": 1788000084.0, "lat": 51.4778, "lon": 0.002619, "speed_kmh": 12.2, "sats": "9", "distance_m": 285.6, "bpm": 147}
+{"type": "fix", "time": 1788000085.0, "lat": 51.4778, "lon": 0.002668, "speed_kmh": 12.2, "sats": "9", "distance_m": 289.0, "bpm": 148}
+{"type": "hr", "time": 1788000085.0, "bpm": 148}
+{"type": "fix", "time": 1788000086.0, "lat": 51.4778, "lon": 0.002717, "speed_kmh": 12.2, "sats": "9", "distance_m": 292.4, "bpm": 149}
+{"type": "fix", "time": 1788000087.0, "lat": 51.4778, "lon": 0.002766, "speed_kmh": 12.2, "sats": "9", "distance_m": 295.8, "bpm": 150}
+{"type": "fix", "time": 1788000088.0, "lat": 51.4778, "lon": 0.002815, "speed_kmh": 12.2, "sats": "9", "distance_m": 299.2, "bpm": 151}
+{"type": "fix", "time": 1788000089.0, "lat": 51.4778, "lon": 0.002865, "speed_kmh": 12.2, "sats": "9", "distance_m": 302.6, "bpm": 152}
+{"type": "fix", "time": 1788000090.0, "lat": 51.4778, "lon": 0.002914, "speed_kmh": 12.2, "sats": "9", "distance_m": 306.0, "bpm": 153}
+{"type": "hr", "time": 1788000090.0, "bpm": 153}
+{"type": "fix", "time": 1788000091.0, "lat": 51.4778, "lon": 0.002963, "speed_kmh": 12.2, "sats": "9", "distance_m": 309.4, "bpm": 147}
+{"type": "fix", "time": 1788000092.0, "lat": 51.4778, "lon": 0.003012, "speed_kmh": 12.2, "sats": "9", "distance_m": 312.8, "bpm": 148}
+{"type": "fix", "time": 1788000093.0, "lat": 51.4778, "lon": 0.003061, "speed_kmh": 12.2, "sats": "9", "distance_m": 316.2, "bpm": 149}
+{"type": "fix", "time": 1788000094.0, "lat": 51.4778, "lon": 0.00311, "speed_kmh": 12.2, "sats": "9", "distance_m": 319.6, "bpm": 150}
+{"type": "fix", "time": 1788000095.0, "lat": 51.4778, "lon": 0.003159, "speed_kmh": 12.2, "sats": "9", "distance_m": 323.0, "bpm": 151}
+{"type": "hr", "time": 1788000095.0, "bpm": 151}
+{"type": "fix", "time": 1788000096.0, "lat": 51.4778, "lon": 0.003208, "speed_kmh": 12.2, "sats": "9", "distance_m": 326.4, "bpm": 152}
+{"type": "fix", "time": 1788000097.0, "lat": 51.4778, "lon": 0.003257, "speed_kmh": 12.2, "sats": "9", "distance_m": 329.8, "bpm": 153}
+{"type": "fix", "time": 1788000098.0, "lat": 51.4778, "lon": 0.003306, "speed_kmh": 12.2, "sats": "9", "distance_m": 333.2, "bpm": 147}
+{"type": "fix", "time": 1788000099.0, "lat": 51.4778, "lon": 0.003355, "speed_kmh": 12.2, "sats": "9", "distance_m": 336.6, "bpm": 148}
+{"type": "fix", "time": 1788000100.0, "lat": 51.4778, "lon": 0.003404, "speed_kmh": 12.2, "sats": "9", "distance_m": 340.0, "bpm": 149}
+{"type": "hr", "time": 1788000100.0, "bpm": 149}
+{"type": "fix", "time": 1788000101.0, "lat": 51.4778, "lon": 0.003453, "speed_kmh": 12.2, "sats": "9", "distance_m": 343.4, "bpm": 150}
+{"type": "fix", "time": 1788000102.0, "lat": 51.4778, "lon": 0.003502, "speed_kmh": 12.2, "sats": "9", "distance_m": 346.8, "bpm": 151}
+{"type": "fix", "time": 1788000103.0, "lat": 51.4778, "lon": 0.003551, "speed_kmh": 12.2, "sats": "9", "distance_m": 350.2, "bpm": 152}
+{"type": "fix", "time": 1788000104.0, "lat": 51.4778, "lon": 0.0036, "speed_kmh": 12.2, "sats": "9", "distance_m": 353.6, "bpm": 153}
+{"type": "fix", "time": 1788000105.0, "lat": 51.4778, "lon": 0.003649, "speed_kmh": 12.2, "sats": "9", "distance_m": 357.0, "bpm": 147}
+{"type": "hr", "time": 1788000105.0, "bpm": 147}
+{"type": "fix", "time": 1788000106.0, "lat": 51.4778, "lon": 0.003698, "speed_kmh": 12.2, "sats": "9", "distance_m": 360.4, "bpm": 148}
+{"type": "fix", "time": 1788000107.0, "lat": 51.4778, "lon": 0.003747, "speed_kmh": 12.2, "sats": "9", "distance_m": 363.8, "bpm": 149}
+{"type": "fix", "time": 1788000108.0, "lat": 51.4778, "lon": 0.003796, "speed_kmh": 12.2, "sats": "9", "distance_m": 367.2, "bpm": 150}
+{"type": "fix", "time": 1788000109.0, "lat": 51.4778, "lon": 0.003845, "speed_kmh": 12.2, "sats": "9", "distance_m": 370.6, "bpm": 151}
+{"type": "fix", "time": 1788000110.0, "lat": 51.4778, "lon": 0.003894, "speed_kmh": 12.2, "sats": "9", "distance_m": 374.0, "bpm": 152}
+{"type": "hr", "time": 1788000110.0, "bpm": 152}
+{"type": "fix", "time": 1788000111.0, "lat": 51.4778, "lon": 0.003943, "speed_kmh": 12.2, "sats": "9", "distance_m": 377.4, "bpm": 153}
+{"type": "fix", "time": 1788000112.0, "lat": 51.4778, "lon": 0.003992, "speed_kmh": 12.2, "sats": "9", "distance_m": 380.8, "bpm": 147}
+{"type": "fix", "time": 1788000113.0, "lat": 51.4778, "lon": 0.004041, "speed_kmh": 12.2, "sats": "9", "distance_m": 384.2, "bpm": 148}
+{"type": "fix", "time": 1788000114.0, "lat": 51.4778, "lon": 0.00409, "speed_kmh": 12.2, "sats": "9", "distance_m": 387.6, "bpm": 149}
+{"type": "fix", "time": 1788000115.0, "lat": 51.4778, "lon": 0.00414, "speed_kmh": 12.2, "sats": "9", "distance_m": 391.0, "bpm": 150}
+{"type": "hr", "time": 1788000115.0, "bpm": 150}
+{"type": "fix", "time": 1788000116.0, "lat": 51.4778, "lon": 0.004189, "speed_kmh": 12.2, "sats": "9", "distance_m": 394.4, "bpm": 151}
+{"type": "fix", "time": 1788000117.0, "lat": 51.4778, "lon": 0.004238, "speed_kmh": 12.2, "sats": "9", "distance_m": 397.8, "bpm": 152}
+{"type": "fix", "time": 1788000118.0, "lat": 51.4778, "lon": 0.004287, "speed_kmh": 12.2, "sats": "9", "distance_m": 401.2, "bpm": 153}
+{"type": "fix", "time": 1788000119.0, "lat": 51.4778, "lon": 0.004336, "speed_kmh": 12.2, "sats": "9", "distance_m": 404.6, "bpm": 147}
+{"type": "fix", "time": 1788000120.0, "lat": 51.4778, "lon": 0.004385, "speed_kmh": 12.2, "sats": "9", "distance_m": 408.0, "bpm": 148}
+{"type": "hr", "time": 1788000120.0, "bpm": 148}
+{"type": "fix", "time": 1788000121.0, "lat": 51.4778, "lon": 0.004434, "speed_kmh": 12.2, "sats": "9", "distance_m": 411.4, "bpm": 149}
+{"type": "fix", "time": 1788000122.0, "lat": 51.4778, "lon": 0.004483, "speed_kmh": 12.2, "sats": "9", "distance_m": 414.8, "bpm": 150}
+{"type": "fix", "time": 1788000123.0, "lat": 51.4778, "lon": 0.004532, "speed_kmh": 12.2, "sats": "9", "distance_m": 418.2, "bpm": 151}
+{"type": "fix", "time": 1788000124.0, "lat": 51.4778, "lon": 0.004581, "speed_kmh": 12.2, "sats": "9", "distance_m": 421.6, "bpm": 152}
+{"type": "fix", "time": 1788000125.0, "lat": 51.4778, "lon": 0.00463, "speed_kmh": 12.2, "sats": "9", "distance_m": 425.0, "bpm": 153}
+{"type": "hr", "time": 1788000125.0, "bpm": 153}
+{"type": "fix", "time": 1788000126.0, "lat": 51.4778, "lon": 0.004679, "speed_kmh": 12.2, "sats": "9", "distance_m": 428.4, "bpm": 147}
+{"type": "fix", "time": 1788000127.0, "lat": 51.4778, "lon": 0.004728, "speed_kmh": 12.2, "sats": "9", "distance_m": 431.8, "bpm": 148}
+{"type": "fix", "time": 1788000128.0, "lat": 51.4778, "lon": 0.004777, "speed_kmh": 12.2, "sats": "9", "distance_m": 435.2, "bpm": 149}
+{"type": "fix", "time": 1788000129.0, "lat": 51.4778, "lon": 0.004826, "speed_kmh": 12.2, "sats": "9", "distance_m": 438.6, "bpm": 150}
+{"type": "fix", "time": 1788000130.0, "lat": 51.4778, "lon": 0.004875, "speed_kmh": 12.2, "sats": "9", "distance_m": 442.0, "bpm": 151}
+{"type": "hr", "time": 1788000130.0, "bpm": 151}
+{"type": "fix", "time": 1788000131.0, "lat": 51.4778, "lon": 0.004924, "speed_kmh": 12.2, "sats": "9", "distance_m": 445.4, "bpm": 152}
+{"type": "fix", "time": 1788000132.0, "lat": 51.4778, "lon": 0.004973, "speed_kmh": 12.2, "sats": "9", "distance_m": 448.8, "bpm": 153}
+{"type": "fix", "time": 1788000133.0, "lat": 51.4778, "lon": 0.005022, "speed_kmh": 12.2, "sats": "9", "distance_m": 452.2, "bpm": 147}
+{"type": "fix", "time": 1788000134.0, "lat": 51.4778, "lon": 0.005071, "speed_kmh": 12.2, "sats": "9", "distance_m": 455.6, "bpm": 148}
+{"type": "fix", "time": 1788000135.0, "lat": 51.4778, "lon": 0.00512, "speed_kmh": 12.2, "sats": "9", "distance_m": 459.0, "bpm": 149}
+{"type": "hr", "time": 1788000135.0, "bpm": 149}
+{"type": "fix", "time": 1788000136.0, "lat": 51.4778, "lon": 0.005169, "speed_kmh": 12.2, "sats": "9", "distance_m": 462.4, "bpm": 150}
+{"type": "fix", "time": 1788000137.0, "lat": 51.4778, "lon": 0.005218, "speed_kmh": 12.2, "sats": "9", "distance_m": 465.8, "bpm": 151}
+{"type": "fix", "time": 1788000138.0, "lat": 51.4778, "lon": 0.005267, "speed_kmh": 12.2, "sats": "9", "distance_m": 469.2, "bpm": 152}
+{"type": "fix", "time": 1788000139.0, "lat": 51.4778, "lon": 0.005316, "speed_kmh": 12.2, "sats": "9", "distance_m": 472.6, "bpm": 153}
+{"type": "fix", "time": 1788000140.0, "lat": 51.4778, "lon": 0.005366, "speed_kmh": 12.2, "sats": "9", "distance_m": 476.0, "bpm": 147}
+{"type": "hr", "time": 1788000140.0, "bpm": 147}
+{"type": "fix", "time": 1788000141.0, "lat": 51.4778, "lon": 0.005415, "speed_kmh": 12.2, "sats": "9", "distance_m": 479.4, "bpm": 148}
+{"type": "fix", "time": 1788000142.0, "lat": 51.4778, "lon": 0.005464, "speed_kmh": 12.2, "sats": "9", "distance_m": 482.8, "bpm": 149}
+{"type": "fix", "time": 1788000143.0, "lat": 51.4778, "lon": 0.005513, "speed_kmh": 12.2, "sats": "9", "distance_m": 486.2, "bpm": 150}
+{"type": "fix", "time": 1788000144.0, "lat": 51.4778, "lon": 0.005562, "speed_kmh": 12.2, "sats": "9", "distance_m": 489.6, "bpm": 151}
+{"type": "fix", "time": 1788000145.0, "lat": 51.4778, "lon": 0.005611, "speed_kmh": 12.2, "sats": "9", "distance_m": 493.0, "bpm": 152}
+{"type": "hr", "time": 1788000145.0, "bpm": 152}
+{"type": "fix", "time": 1788000146.0, "lat": 51.4778, "lon": 0.00566, "speed_kmh": 12.2, "sats": "9", "distance_m": 496.4, "bpm": 153}
+{"type": "fix", "time": 1788000147.0, "lat": 51.4778, "lon": 0.005709, "speed_kmh": 12.2, "sats": "9", "distance_m": 499.8, "bpm": 147}
+{"type": "fix", "time": 1788000148.0, "lat": 51.4778, "lon": 0.005758, "speed_kmh": 12.2, "sats": "9", "distance_m": 503.2, "bpm": 148}
+{"type": "fix", "time": 1788000149.0, "lat": 51.4778, "lon": 0.005807, "speed_kmh": 12.2, "sats": "9", "distance_m": 506.6, "bpm": 149}
+{"type": "fix", "time": 1788000150.0, "lat": 51.4778, "lon": 0.005856, "speed_kmh": 12.2, "sats": "9", "distance_m": 510.0, "bpm": 150}
+{"type": "hr", "time": 1788000150.0, "bpm": 150}
+{"type": "fix", "time": 1788000151.0, "lat": 51.4778, "lon": 0.005905, "speed_kmh": 12.2, "sats": "9", "distance_m": 513.4, "bpm": 151}
+{"type": "fix", "time": 1788000152.0, "lat": 51.4778, "lon": 0.005954, "speed_kmh": 12.2, "sats": "9", "distance_m": 516.8, "bpm": 152}
+{"type": "fix", "time": 1788000153.0, "lat": 51.4778, "lon": 0.006003, "speed_kmh": 12.2, "sats": "9", "distance_m": 520.2, "bpm": 153}
+{"type": "fix", "time": 1788000154.0, "lat": 51.4778, "lon": 0.006052, "speed_kmh": 12.2, "sats": "9", "distance_m": 523.6, "bpm": 147}
+{"type": "fix", "time": 1788000155.0, "lat": 51.4778, "lon": 0.006101, "speed_kmh": 12.2, "sats": "9", "distance_m": 527.0, "bpm": 148}
+{"type": "hr", "time": 1788000155.0, "bpm": 148}
+{"type": "fix", "time": 1788000156.0, "lat": 51.4778, "lon": 0.00615, "speed_kmh": 12.2, "sats": "9", "distance_m": 530.4, "bpm": 149}
+{"type": "fix", "time": 1788000157.0, "lat": 51.4778, "lon": 0.006199, "speed_kmh": 12.2, "sats": "9", "distance_m": 533.8, "bpm": 150}
+{"type": "fix", "time": 1788000158.0, "lat": 51.4778, "lon": 0.006248, "speed_kmh": 12.2, "sats": "9", "distance_m": 537.2, "bpm": 151}
+{"type": "fix", "time": 1788000159.0, "lat": 51.4778, "lon": 0.006297, "speed_kmh": 12.2, "sats": "9", "distance_m": 540.6, "bpm": 152}
+{"type": "fix", "time": 1788000160.0, "lat": 51.4778, "lon": 0.006346, "speed_kmh": 12.2, "sats": "9", "distance_m": 544.0, "bpm": 153}
+{"type": "hr", "time": 1788000160.0, "bpm": 153}
+{"type": "fix", "time": 1788000161.0, "lat": 51.4778, "lon": 0.006395, "speed_kmh": 12.2, "sats": "9", "distance_m": 547.4, "bpm": 147}
+{"type": "fix", "time": 1788000162.0, "lat": 51.4778, "lon": 0.006444, "speed_kmh": 12.2, "sats": "9", "distance_m": 550.8, "bpm": 148}
+{"type": "fix", "time": 1788000163.0, "lat": 51.4778, "lon": 0.006493, "speed_kmh": 12.2, "sats": "9", "distance_m": 554.2, "bpm": 149}
+{"type": "fix", "time": 1788000164.0, "lat": 51.4778, "lon": 0.006542, "speed_kmh": 12.2, "sats": "9", "distance_m": 557.6, "bpm": 150}
+{"type": "fix", "time": 1788000165.0, "lat": 51.4778, "lon": 0.006591, "speed_kmh": 12.2, "sats": "9", "distance_m": 561.0, "bpm": 151}
+{"type": "hr", "time": 1788000165.0, "bpm": 151}
+{"type": "fix", "time": 1788000166.0, "lat": 51.4778, "lon": 0.006641, "speed_kmh": 12.2, "sats": "9", "distance_m": 564.4, "bpm": 152}
+{"type": "fix", "time": 1788000167.0, "lat": 51.4778, "lon": 0.00669, "speed_kmh": 12.2, "sats": "9", "distance_m": 567.8, "bpm": 153}
+{"type": "fix", "time": 1788000168.0, "lat": 51.4778, "lon": 0.006739, "speed_kmh": 12.2, "sats": "9", "distance_m": 571.2, "bpm": 147}
+{"type": "fix", "time": 1788000169.0, "lat": 51.4778, "lon": 0.006788, "speed_kmh": 12.2, "sats": "9", "distance_m": 574.6, "bpm": 148}
+{"type": "fix", "time": 1788000170.0, "lat": 51.4778, "lon": 0.006837, "speed_kmh": 12.2, "sats": "9", "distance_m": 578.0, "bpm": 149}
+{"type": "hr", "time": 1788000170.0, "bpm": 149}
+{"type": "fix", "time": 1788000171.0, "lat": 51.4778, "lon": 0.006886, "speed_kmh": 12.2, "sats": "9", "distance_m": 581.4, "bpm": 150}
+{"type": "fix", "time": 1788000172.0, "lat": 51.4778, "lon": 0.006935, "speed_kmh": 12.2, "sats": "9", "distance_m": 584.8, "bpm": 151}
+{"type": "fix", "time": 1788000173.0, "lat": 51.4778, "lon": 0.006984, "speed_kmh": 12.2, "sats": "9", "distance_m": 588.2, "bpm": 152}
+{"type": "fix", "time": 1788000174.0, "lat": 51.4778, "lon": 0.007033, "speed_kmh": 12.2, "sats": "9", "distance_m": 591.6, "bpm": 153}
+{"type": "fix", "time": 1788000175.0, "lat": 51.4778, "lon": 0.007082, "speed_kmh": 12.2, "sats": "9", "distance_m": 595.0, "bpm": 147}
+{"type": "hr", "time": 1788000175.0, "bpm": 147}
+{"type": "fix", "time": 1788000176.0, "lat": 51.4778, "lon": 0.007131, "speed_kmh": 12.2, "sats": "9", "distance_m": 598.4, "bpm": 148}
+{"type": "fix", "time": 1788000177.0, "lat": 51.4778, "lon": 0.00718, "speed_kmh": 12.2, "sats": "9", "distance_m": 601.8, "bpm": 149}
+{"type": "fix", "time": 1788000178.0, "lat": 51.4778, "lon": 0.007229, "speed_kmh": 12.2, "sats": "9", "distance_m": 605.2, "bpm": 150}
+{"type": "fix", "time": 1788000179.0, "lat": 51.4778, "lon": 0.007278, "speed_kmh": 12.2, "sats": "9", "distance_m": 608.6, "bpm": 151}
+{"type": "fix", "time": 1788000180.0, "lat": 51.4778, "lon": 0.007327, "speed_kmh": 12.2, "sats": "9", "distance_m": 612.0, "bpm": 152}
+{"type": "hr", "time": 1788000180.0, "bpm": 152}
+{"type": "fix", "time": 1788000181.0, "lat": 51.4778, "lon": 0.007376, "speed_kmh": 12.2, "sats": "9", "distance_m": 615.4, "bpm": 153}
+{"type": "fix", "time": 1788000182.0, "lat": 51.4778, "lon": 0.007425, "speed_kmh": 12.2, "sats": "9", "distance_m": 618.8, "bpm": 147}
+{"type": "fix", "time": 1788000183.0, "lat": 51.4778, "lon": 0.007474, "speed_kmh": 12.2, "sats": "9", "distance_m": 622.2, "bpm": 148}
+{"type": "fix", "time": 1788000184.0, "lat": 51.4778, "lon": 0.007523, "speed_kmh": 12.2, "sats": "9", "distance_m": 625.6, "bpm": 149}
+{"type": "fix", "time": 1788000185.0, "lat": 51.4778, "lon": 0.007572, "speed_kmh": 12.2, "sats": "9", "distance_m": 629.0, "bpm": 150}
+{"type": "hr", "time": 1788000185.0, "bpm": 150}
+{"type": "fix", "time": 1788000186.0, "lat": 51.4778, "lon": 0.007621, "speed_kmh": 12.2, "sats": "9", "distance_m": 632.4, "bpm": 151}
+{"type": "fix", "time": 1788000187.0, "lat": 51.4778, "lon": 0.00767, "speed_kmh": 12.2, "sats": "9", "distance_m": 635.8, "bpm": 152}
+{"type": "fix", "time": 1788000188.0, "lat": 51.4778, "lon": 0.007719, "speed_kmh": 12.2, "sats": "9", "distance_m": 639.2, "bpm": 153}
+{"type": "fix", "time": 1788000189.0, "lat": 51.4778, "lon": 0.007768, "speed_kmh": 12.2, "sats": "9", "distance_m": 642.6, "bpm": 147}
+{"type": "fix", "time": 1788000190.0, "lat": 51.4778, "lon": 0.007817, "speed_kmh": 12.2, "sats": "9", "distance_m": 646.0, "bpm": 148}
+{"type": "hr", "time": 1788000190.0, "bpm": 148}
+{"type": "fix", "time": 1788000191.0, "lat": 51.4778, "lon": 0.007867, "speed_kmh": 12.2, "sats": "9", "distance_m": 649.4, "bpm": 149}
+{"type": "fix", "time": 1788000192.0, "lat": 51.4778, "lon": 0.007916, "speed_kmh": 12.2, "sats": "9", "distance_m": 652.8, "bpm": 150}
+{"type": "fix", "time": 1788000193.0, "lat": 51.4778, "lon": 0.007965, "speed_kmh": 12.2, "sats": "9", "distance_m": 656.2, "bpm": 151}
+{"type": "fix", "time": 1788000194.0, "lat": 51.4778, "lon": 0.008014, "speed_kmh": 12.2, "sats": "9", "distance_m": 659.6, "bpm": 152}
+{"type": "fix", "time": 1788000195.0, "lat": 51.4778, "lon": 0.008063, "speed_kmh": 12.2, "sats": "9", "distance_m": 663.0, "bpm": 153}
+{"type": "hr", "time": 1788000195.0, "bpm": 153}
+{"type": "fix", "time": 1788000196.0, "lat": 51.4778, "lon": 0.008112, "speed_kmh": 12.2, "sats": "9", "distance_m": 666.4, "bpm": 147}
+{"type": "fix", "time": 1788000197.0, "lat": 51.4778, "lon": 0.008161, "speed_kmh": 12.2, "sats": "9", "distance_m": 669.8, "bpm": 148}
+{"type": "fix", "time": 1788000198.0, "lat": 51.4778, "lon": 0.00821, "speed_kmh": 12.2, "sats": "9", "distance_m": 673.2, "bpm": 149}
+{"type": "fix", "time": 1788000199.0, "lat": 51.4778, "lon": 0.008259, "speed_kmh": 12.2, "sats": "9", "distance_m": 676.6, "bpm": 150}
+{"type": "fix", "time": 1788000200.0, "lat": 51.4778, "lon": 0.008308, "speed_kmh": 12.2, "sats": "9", "distance_m": 680.0, "bpm": 151}
+{"type": "hr", "time": 1788000200.0, "bpm": 151}
+{"type": "fix", "time": 1788000201.0, "lat": 51.4778, "lon": 0.008357, "speed_kmh": 12.2, "sats": "9", "distance_m": 683.4, "bpm": 152}
+{"type": "fix", "time": 1788000202.0, "lat": 51.4778, "lon": 0.008406, "speed_kmh": 12.2, "sats": "9", "distance_m": 686.8, "bpm": 153}
+{"type": "fix", "time": 1788000203.0, "lat": 51.4778, "lon": 0.008455, "speed_kmh": 12.2, "sats": "9", "distance_m": 690.2, "bpm": 147}
+{"type": "fix", "time": 1788000204.0, "lat": 51.4778, "lon": 0.008504, "speed_kmh": 12.2, "sats": "9", "distance_m": 693.6, "bpm": 148}
+{"type": "fix", "time": 1788000205.0, "lat": 51.4778, "lon": 0.008553, "speed_kmh": 12.2, "sats": "9", "distance_m": 697.0, "bpm": 149}
+{"type": "hr", "time": 1788000205.0, "bpm": 149}
+{"type": "fix", "time": 1788000206.0, "lat": 51.4778, "lon": 0.008602, "speed_kmh": 12.2, "sats": "9", "distance_m": 700.4, "bpm": 150}
+{"type": "fix", "time": 1788000207.0, "lat": 51.4778, "lon": 0.008651, "speed_kmh": 12.2, "sats": "9", "distance_m": 703.8, "bpm": 151}
+{"type": "fix", "time": 1788000208.0, "lat": 51.4778, "lon": 0.0087, "speed_kmh": 12.2, "sats": "9", "distance_m": 707.2, "bpm": 152}
+{"type": "fix", "time": 1788000209.0, "lat": 51.4778, "lon": 0.008749, "speed_kmh": 12.2, "sats": "9", "distance_m": 710.6, "bpm": 153}
+{"type": "fix", "time": 1788000210.0, "lat": 51.4778, "lon": 0.008798, "speed_kmh": 12.2, "sats": "9", "distance_m": 714.0, "bpm": 147}
+{"type": "hr", "time": 1788000210.0, "bpm": 147}
+{"type": "fix", "time": 1788000211.0, "lat": 51.4778, "lon": 0.008847, "speed_kmh": 12.2, "sats": "9", "distance_m": 717.4, "bpm": 148}
+{"type": "fix", "time": 1788000212.0, "lat": 51.4778, "lon": 0.008896, "speed_kmh": 12.2, "sats": "9", "distance_m": 720.8, "bpm": 149}
+{"type": "fix", "time": 1788000213.0, "lat": 51.4778, "lon": 0.008945, "speed_kmh": 12.2, "sats": "9", "distance_m": 724.2, "bpm": 150}
+{"type": "fix", "time": 1788000214.0, "lat": 51.4778, "lon": 0.008994, "speed_kmh": 12.2, "sats": "9", "distance_m": 727.6, "bpm": 151}
+{"type": "fix", "time": 1788000215.0, "lat": 51.4778, "lon": 0.009043, "speed_kmh": 12.2, "sats": "9", "distance_m": 731.0, "bpm": 152}
+{"type": "hr", "time": 1788000215.0, "bpm": 152}
+{"type": "fix", "time": 1788000216.0, "lat": 51.4778, "lon": 0.009092, "speed_kmh": 12.2, "sats": "9", "distance_m": 734.4, "bpm": 153}
+{"type": "fix", "time": 1788000217.0, "lat": 51.4778, "lon": 0.009142, "speed_kmh": 12.2, "sats": "9", "distance_m": 737.8, "bpm": 147}
+{"type": "fix", "time": 1788000218.0, "lat": 51.4778, "lon": 0.009191, "speed_kmh": 12.2, "sats": "9", "distance_m": 741.2, "bpm": 148}
+{"type": "fix", "time": 1788000219.0, "lat": 51.4778, "lon": 0.00924, "speed_kmh": 12.2, "sats": "9", "distance_m": 744.6, "bpm": 149}
+{"type": "fix", "time": 1788000220.0, "lat": 51.4778, "lon": 0.009289, "speed_kmh": 12.2, "sats": "9", "distance_m": 748.0, "bpm": 150}
+{"type": "hr", "time": 1788000220.0, "bpm": 150}
+{"type": "fix", "time": 1788000221.0, "lat": 51.4778, "lon": 0.009338, "speed_kmh": 12.2, "sats": "9", "distance_m": 751.4, "bpm": 151}
+{"type": "fix", "time": 1788000222.0, "lat": 51.4778, "lon": 0.009387, "speed_kmh": 12.2, "sats": "9", "distance_m": 754.8, "bpm": 152}
+{"type": "fix", "time": 1788000223.0, "lat": 51.4778, "lon": 0.009436, "speed_kmh": 12.2, "sats": "9", "distance_m": 758.2, "bpm": 153}
+{"type": "fix", "time": 1788000224.0, "lat": 51.4778, "lon": 0.009485, "speed_kmh": 12.2, "sats": "9", "distance_m": 761.6, "bpm": 147}
+{"type": "fix", "time": 1788000225.0, "lat": 51.4778, "lon": 0.009534, "speed_kmh": 12.2, "sats": "9", "distance_m": 765.0, "bpm": 148}
+{"type": "hr", "time": 1788000225.0, "bpm": 148}
+{"type": "fix", "time": 1788000226.0, "lat": 51.4778, "lon": 0.009583, "speed_kmh": 12.2, "sats": "9", "distance_m": 768.4, "bpm": 149}
+{"type": "fix", "time": 1788000227.0, "lat": 51.4778, "lon": 0.009632, "speed_kmh": 12.2, "sats": "9", "distance_m": 771.8, "bpm": 150}
+{"type": "fix", "time": 1788000228.0, "lat": 51.4778, "lon": 0.009681, "speed_kmh": 12.2, "sats": "9", "distance_m": 775.2, "bpm": 151}
+{"type": "fix", "time": 1788000229.0, "lat": 51.4778, "lon": 0.00973, "speed_kmh": 12.2, "sats": "9", "distance_m": 778.6, "bpm": 152}
+{"type": "fix", "time": 1788000230.0, "lat": 51.4778, "lon": 0.009779, "speed_kmh": 12.2, "sats": "9", "distance_m": 782.0, "bpm": 153}
+{"type": "hr", "time": 1788000230.0, "bpm": 153}
+{"type": "fix", "time": 1788000231.0, "lat": 51.4778, "lon": 0.009828, "speed_kmh": 12.2, "sats": "9", "distance_m": 785.4, "bpm": 147}
+{"type": "fix", "time": 1788000232.0, "lat": 51.4778, "lon": 0.009877, "speed_kmh": 12.2, "sats": "9", "distance_m": 788.8, "bpm": 148}
+{"type": "fix", "time": 1788000233.0, "lat": 51.4778, "lon": 0.009926, "speed_kmh": 12.2, "sats": "9", "distance_m": 792.2, "bpm": 149}
+{"type": "fix", "time": 1788000234.0, "lat": 51.4778, "lon": 0.009975, "speed_kmh": 12.2, "sats": "9", "distance_m": 795.6, "bpm": 150}
+{"type": "fix", "time": 1788000235.0, "lat": 51.4778, "lon": 0.010024, "speed_kmh": 12.2, "sats": "9", "distance_m": 799.0, "bpm": 151}
+{"type": "hr", "time": 1788000235.0, "bpm": 151}
+{"type": "fix", "time": 1788000236.0, "lat": 51.4778, "lon": 0.010073, "speed_kmh": 12.2, "sats": "9", "distance_m": 802.4, "bpm": 152}
+{"type": "fix", "time": 1788000237.0, "lat": 51.4778, "lon": 0.010122, "speed_kmh": 12.2, "sats": "9", "distance_m": 805.8, "bpm": 153}
+{"type": "fix", "time": 1788000238.0, "lat": 51.4778, "lon": 0.010171, "speed_kmh": 12.2, "sats": "9", "distance_m": 809.2, "bpm": 147}
+{"type": "fix", "time": 1788000239.0, "lat": 51.4778, "lon": 0.01022, "speed_kmh": 12.2, "sats": "9", "distance_m": 812.6, "bpm": 148}
+{"type": "fix", "time": 1788000240.0, "lat": 51.4778, "lon": 0.010269, "speed_kmh": 12.2, "sats": "9", "distance_m": 816.0, "bpm": 149}
+{"type": "hr", "time": 1788000240.0, "bpm": 149}
+{"type": "fix", "time": 1788000241.0, "lat": 51.4778, "lon": 0.010318, "speed_kmh": 12.2, "sats": "9", "distance_m": 819.4, "bpm": 150}
+{"type": "fix", "time": 1788000242.0, "lat": 51.4778, "lon": 0.010368, "speed_kmh": 12.2, "sats": "9", "distance_m": 822.8, "bpm": 151}
+{"type": "fix", "time": 1788000243.0, "lat": 51.4778, "lon": 0.010417, "speed_kmh": 12.2, "sats": "9", "distance_m": 826.2, "bpm": 152}
+{"type": "fix", "time": 1788000244.0, "lat": 51.4778, "lon": 0.010466, "speed_kmh": 12.2, "sats": "9", "distance_m": 829.6, "bpm": 153}
+{"type": "fix", "time": 1788000245.0, "lat": 51.4778, "lon": 0.010515, "speed_kmh": 12.2, "sats": "9", "distance_m": 833.0, "bpm": 147}
+{"type": "hr", "time": 1788000245.0, "bpm": 147}
+{"type": "fix", "time": 1788000246.0, "lat": 51.4778, "lon": 0.010564, "speed_kmh": 12.2, "sats": "9", "distance_m": 836.4, "bpm": 148}
+{"type": "fix", "time": 1788000247.0, "lat": 51.4778, "lon": 0.010613, "speed_kmh": 12.2, "sats": "9", "distance_m": 839.8, "bpm": 149}
+{"type": "fix", "time": 1788000248.0, "lat": 51.4778, "lon": 0.010662, "speed_kmh": 12.2, "sats": "9", "distance_m": 843.2, "bpm": 150}
+{"type": "fix", "time": 1788000249.0, "lat": 51.4778, "lon": 0.010711, "speed_kmh": 12.2, "sats": "9", "distance_m": 846.6, "bpm": 151}
+{"type": "fix", "time": 1788000250.0, "lat": 51.4778, "lon": 0.01076, "speed_kmh": 12.2, "sats": "9", "distance_m": 850.0, "bpm": 152}
+{"type": "hr", "time": 1788000250.0, "bpm": 152}
+{"type": "fix", "time": 1788000251.0, "lat": 51.4778, "lon": 0.010809, "speed_kmh": 12.2, "sats": "9", "distance_m": 853.4, "bpm": 153}
+{"type": "fix", "time": 1788000252.0, "lat": 51.4778, "lon": 0.010858, "speed_kmh": 12.2, "sats": "9", "distance_m": 856.8, "bpm": 147}
+{"type": "fix", "time": 1788000253.0, "lat": 51.4778, "lon": 0.010907, "speed_kmh": 12.2, "sats": "9", "distance_m": 860.2, "bpm": 148}
+{"type": "fix", "time": 1788000254.0, "lat": 51.4778, "lon": 0.010956, "speed_kmh": 12.2, "sats": "9", "distance_m": 863.6, "bpm": 149}
+{"type": "fix", "time": 1788000255.0, "lat": 51.4778, "lon": 0.011005, "speed_kmh": 12.2, "sats": "9", "distance_m": 867.0, "bpm": 150}
+{"type": "hr", "time": 1788000255.0, "bpm": 150}
+{"type": "fix", "time": 1788000256.0, "lat": 51.4778, "lon": 0.011054, "speed_kmh": 12.2, "sats": "9", "distance_m": 870.4, "bpm": 151}
+{"type": "fix", "time": 1788000257.0, "lat": 51.4778, "lon": 0.011103, "speed_kmh": 12.2, "sats": "9", "distance_m": 873.8, "bpm": 152}
+{"type": "fix", "time": 1788000258.0, "lat": 51.4778, "lon": 0.011152, "speed_kmh": 12.2, "sats": "9", "distance_m": 877.2, "bpm": 153}
+{"type": "fix", "time": 1788000259.0, "lat": 51.4778, "lon": 0.011201, "speed_kmh": 12.2, "sats": "9", "distance_m": 880.6, "bpm": 147}
+{"type": "fix", "time": 1788000260.0, "lat": 51.4778, "lon": 0.01125, "speed_kmh": 12.2, "sats": "9", "distance_m": 884.0, "bpm": 148}
+{"type": "hr", "time": 1788000260.0, "bpm": 148}
+{"type": "fix", "time": 1788000261.0, "lat": 51.4778, "lon": 0.011299, "speed_kmh": 12.2, "sats": "9", "distance_m": 887.4, "bpm": 149}
+{"type": "fix", "time": 1788000262.0, "lat": 51.4778, "lon": 0.011348, "speed_kmh": 12.2, "sats": "9", "distance_m": 890.8, "bpm": 150}
+{"type": "fix", "time": 1788000263.0, "lat": 51.4778, "lon": 0.011397, "speed_kmh": 12.2, "sats": "9", "distance_m": 894.2, "bpm": 151}
+{"type": "fix", "time": 1788000264.0, "lat": 51.4778, "lon": 0.011446, "speed_kmh": 12.2, "sats": "9", "distance_m": 897.6, "bpm": 152}
+{"type": "fix", "time": 1788000265.0, "lat": 51.4778, "lon": 0.011495, "speed_kmh": 12.2, "sats": "9", "distance_m": 901.0, "bpm": 153}
+{"type": "hr", "time": 1788000265.0, "bpm": 153}
+{"type": "fix", "time": 1788000266.0, "lat": 51.4778, "lon": 0.011544, "speed_kmh": 12.2, "sats": "9", "distance_m": 904.4, "bpm": 147}
+{"type": "fix", "time": 1788000267.0, "lat": 51.4778, "lon": 0.011594, "speed_kmh": 12.2, "sats": "9", "distance_m": 907.8, "bpm": 148}
+{"type": "fix", "time": 1788000268.0, "lat": 51.4778, "lon": 0.011643, "speed_kmh": 12.2, "sats": "9", "distance_m": 911.2, "bpm": 149}
+{"type": "fix", "time": 1788000269.0, "lat": 51.4778, "lon": 0.011692, "speed_kmh": 12.2, "sats": "9", "distance_m": 914.6, "bpm": 150}
+{"type": "fix", "time": 1788000270.0, "lat": 51.4778, "lon": 0.011741, "speed_kmh": 12.2, "sats": "9", "distance_m": 918.0, "bpm": 151}
+{"type": "hr", "time": 1788000270.0, "bpm": 151}
+{"type": "fix", "time": 1788000271.0, "lat": 51.4778, "lon": 0.01179, "speed_kmh": 12.2, "sats": "9", "distance_m": 921.4, "bpm": 152}
+{"type": "fix", "time": 1788000272.0, "lat": 51.4778, "lon": 0.011839, "speed_kmh": 12.2, "sats": "9", "distance_m": 924.8, "bpm": 153}
+{"type": "fix", "time": 1788000273.0, "lat": 51.4778, "lon": 0.011888, "speed_kmh": 12.2, "sats": "9", "distance_m": 928.2, "bpm": 147}
+{"type": "fix", "time": 1788000274.0, "lat": 51.4778, "lon": 0.011937, "speed_kmh": 12.2, "sats": "9", "distance_m": 931.6, "bpm": 148}
+{"type": "fix", "time": 1788000275.0, "lat": 51.4778, "lon": 0.011986, "speed_kmh": 12.2, "sats": "9", "distance_m": 935.0, "bpm": 149}
+{"type": "hr", "time": 1788000275.0, "bpm": 149}
+{"type": "fix", "time": 1788000276.0, "lat": 51.4778, "lon": 0.012035, "speed_kmh": 12.2, "sats": "9", "distance_m": 938.4, "bpm": 150}
+{"type": "fix", "time": 1788000277.0, "lat": 51.4778, "lon": 0.012084, "speed_kmh": 12.2, "sats": "9", "distance_m": 941.8, "bpm": 151}
+{"type": "fix", "time": 1788000278.0, "lat": 51.4778, "lon": 0.012133, "speed_kmh": 12.2, "sats": "9", "distance_m": 945.2, "bpm": 152}
+{"type": "fix", "time": 1788000279.0, "lat": 51.4778, "lon": 0.012182, "speed_kmh": 12.2, "sats": "9", "distance_m": 948.6, "bpm": 153}
+{"type": "fix", "time": 1788000280.0, "lat": 51.4778, "lon": 0.012231, "speed_kmh": 12.2, "sats": "9", "distance_m": 952.0, "bpm": 147}
+{"type": "hr", "time": 1788000280.0, "bpm": 147}
+{"type": "fix", "time": 1788000281.0, "lat": 51.4778, "lon": 0.01228, "speed_kmh": 12.2, "sats": "9", "distance_m": 955.4, "bpm": 148}
+{"type": "fix", "time": 1788000282.0, "lat": 51.4778, "lon": 0.012329, "speed_kmh": 12.2, "sats": "9", "distance_m": 958.8, "bpm": 149}
+{"type": "fix", "time": 1788000283.0, "lat": 51.4778, "lon": 0.012378, "speed_kmh": 12.2, "sats": "9", "distance_m": 962.2, "bpm": 150}
+{"type": "fix", "time": 1788000284.0, "lat": 51.4778, "lon": 0.012427, "speed_kmh": 12.2, "sats": "9", "distance_m": 965.6, "bpm": 151}
+{"type": "fix", "time": 1788000285.0, "lat": 51.4778, "lon": 0.012476, "speed_kmh": 12.2, "sats": "9", "distance_m": 969.0, "bpm": 152}
+{"type": "hr", "time": 1788000285.0, "bpm": 152}
+{"type": "fix", "time": 1788000286.0, "lat": 51.4778, "lon": 0.012525, "speed_kmh": 12.2, "sats": "9", "distance_m": 972.4, "bpm": 153}
+{"type": "fix", "time": 1788000287.0, "lat": 51.4778, "lon": 0.012574, "speed_kmh": 12.2, "sats": "9", "distance_m": 975.8, "bpm": 147}
+{"type": "fix", "time": 1788000288.0, "lat": 51.4778, "lon": 0.012623, "speed_kmh": 12.2, "sats": "9", "distance_m": 979.2, "bpm": 148}
+{"type": "fix", "time": 1788000289.0, "lat": 51.4778, "lon": 0.012672, "speed_kmh": 12.2, "sats": "9", "distance_m": 982.6, "bpm": 149}
+{"type": "fix", "time": 1788000290.0, "lat": 51.4778, "lon": 0.012721, "speed_kmh": 12.2, "sats": "9", "distance_m": 986.0, "bpm": 150}
+{"type": "hr", "time": 1788000290.0, "bpm": 150}
+{"type": "fix", "time": 1788000291.0, "lat": 51.4778, "lon": 0.01277, "speed_kmh": 12.2, "sats": "9", "distance_m": 989.4, "bpm": 151}
+{"type": "fix", "time": 1788000292.0, "lat": 51.4778, "lon": 0.012819, "speed_kmh": 12.2, "sats": "9", "distance_m": 992.8, "bpm": 152}
+{"type": "fix", "time": 1788000293.0, "lat": 51.4778, "lon": 0.012869, "speed_kmh": 12.2, "sats": "9", "distance_m": 996.2, "bpm": 153}
+{"type": "fix", "time": 1788000294.0, "lat": 51.4778, "lon": 0.012918, "speed_kmh": 12.2, "sats": "9", "distance_m": 999.6, "bpm": 147}
+{"type": "fix", "time": 1788000295.0, "lat": 51.4778, "lon": 0.012967, "speed_kmh": 12.2, "sats": "9", "distance_m": 1003.0, "bpm": 148}
+{"type": "hr", "time": 1788000295.0, "bpm": 148}
+{"type": "fix", "time": 1788000296.0, "lat": 51.4778, "lon": 0.013016, "speed_kmh": 12.2, "sats": "9", "distance_m": 1006.4, "bpm": 149}
+{"type": "fix", "time": 1788000297.0, "lat": 51.4778, "lon": 0.013065, "speed_kmh": 12.2, "sats": "9", "distance_m": 1009.8, "bpm": 150}
+{"type": "fix", "time": 1788000298.0, "lat": 51.4778, "lon": 0.013114, "speed_kmh": 12.2, "sats": "9", "distance_m": 1013.2, "bpm": 151}
+{"type": "fix", "time": 1788000299.0, "lat": 51.4778, "lon": 0.013163, "speed_kmh": 12.2, "sats": "9", "distance_m": 1016.6, "bpm": 152}
+{"type": "fix", "time": 1788000300.0, "lat": 51.4778, "lon": 0.013212, "speed_kmh": 12.2, "sats": "9", "distance_m": 1020.0, "bpm": 153}
+{"type": "hr", "time": 1788000300.0, "bpm": 153}
+{"type": "fix", "time": 1788000301.0, "lat": 51.4778, "lon": 0.013261, "speed_kmh": 12.2, "sats": "9", "distance_m": 1023.4, "bpm": 147}
+{"type": "fix", "time": 1788000302.0, "lat": 51.4778, "lon": 0.01331, "speed_kmh": 12.2, "sats": "9", "distance_m": 1026.8, "bpm": 148}
+{"type": "fix", "time": 1788000303.0, "lat": 51.4778, "lon": 0.013359, "speed_kmh": 12.2, "sats": "9", "distance_m": 1030.2, "bpm": 149}
+{"type": "fix", "time": 1788000304.0, "lat": 51.4778, "lon": 0.013408, "speed_kmh": 12.2, "sats": "9", "distance_m": 1033.6, "bpm": 150}
+{"type": "fix", "time": 1788000305.0, "lat": 51.4778, "lon": 0.013457, "speed_kmh": 12.2, "sats": "9", "distance_m": 1037.0, "bpm": 151}
+{"type": "hr", "time": 1788000305.0, "bpm": 151}
+{"type": "fix", "time": 1788000306.0, "lat": 51.4778, "lon": 0.013506, "speed_kmh": 12.2, "sats": "9", "distance_m": 1040.4, "bpm": 152}
+{"type": "fix", "time": 1788000307.0, "lat": 51.4778, "lon": 0.013555, "speed_kmh": 12.2, "sats": "9", "distance_m": 1043.8, "bpm": 153}
+{"type": "fix", "time": 1788000308.0, "lat": 51.4778, "lon": 0.013604, "speed_kmh": 12.2, "sats": "9", "distance_m": 1047.2, "bpm": 147}
+{"type": "fix", "time": 1788000309.0, "lat": 51.4778, "lon": 0.013653, "speed_kmh": 12.2, "sats": "9", "distance_m": 1050.6, "bpm": 148}
+{"type": "fix", "time": 1788000310.0, "lat": 51.4778, "lon": 0.013702, "speed_kmh": 12.2, "sats": "9", "distance_m": 1054.0, "bpm": 149}
+{"type": "hr", "time": 1788000310.0, "bpm": 149}
+{"type": "fix", "time": 1788000311.0, "lat": 51.4778, "lon": 0.013751, "speed_kmh": 12.2, "sats": "9", "distance_m": 1057.4, "bpm": 150}
+{"type": "fix", "time": 1788000312.0, "lat": 51.4778, "lon": 0.0138, "speed_kmh": 12.2, "sats": "9", "distance_m": 1060.8, "bpm": 151}
+{"type": "fix", "time": 1788000313.0, "lat": 51.4778, "lon": 0.013849, "speed_kmh": 12.2, "sats": "9", "distance_m": 1064.2, "bpm": 152}
+{"type": "fix", "time": 1788000314.0, "lat": 51.4778, "lon": 0.013898, "speed_kmh": 12.2, "sats": "9", "distance_m": 1067.6, "bpm": 153}
+{"type": "fix", "time": 1788000315.0, "lat": 51.4778, "lon": 0.013947, "speed_kmh": 12.2, "sats": "9", "distance_m": 1071.0, "bpm": 147}
+{"type": "hr", "time": 1788000315.0, "bpm": 147}
+{"type": "fix", "time": 1788000316.0, "lat": 51.4778, "lon": 0.013996, "speed_kmh": 12.2, "sats": "9", "distance_m": 1074.4, "bpm": 148}
+{"type": "fix", "time": 1788000317.0, "lat": 51.4778, "lon": 0.014045, "speed_kmh": 12.2, "sats": "9", "distance_m": 1077.8, "bpm": 149}
+{"type": "fix", "time": 1788000318.0, "lat": 51.4778, "lon": 0.014095, "speed_kmh": 12.2, "sats": "9", "distance_m": 1081.2, "bpm": 150}
+{"type": "fix", "time": 1788000319.0, "lat": 51.4778, "lon": 0.014144, "speed_kmh": 12.2, "sats": "9", "distance_m": 1084.6, "bpm": 151}
+{"type": "fix", "time": 1788000320.0, "lat": 51.4778, "lon": 0.014193, "speed_kmh": 12.2, "sats": "9", "distance_m": 1088.0, "bpm": 152}
+{"type": "hr", "time": 1788000320.0, "bpm": 152}
+{"type": "fix", "time": 1788000321.0, "lat": 51.4778, "lon": 0.014242, "speed_kmh": 12.2, "sats": "9", "distance_m": 1091.4, "bpm": 153}
+{"type": "fix", "time": 1788000322.0, "lat": 51.4778, "lon": 0.014291, "speed_kmh": 12.2, "sats": "9", "distance_m": 1094.8, "bpm": 147}
+{"type": "fix", "time": 1788000323.0, "lat": 51.4778, "lon": 0.01434, "speed_kmh": 12.2, "sats": "9", "distance_m": 1098.2, "bpm": 148}
+{"type": "fix", "time": 1788000324.0, "lat": 51.4778, "lon": 0.014389, "speed_kmh": 12.2, "sats": "9", "distance_m": 1101.6, "bpm": 149}
+{"type": "fix", "time": 1788000325.0, "lat": 51.4778, "lon": 0.014438, "speed_kmh": 12.2, "sats": "9", "distance_m": 1105.0, "bpm": 150}
+{"type": "hr", "time": 1788000325.0, "bpm": 150}
+{"type": "fix", "time": 1788000326.0, "lat": 51.4778, "lon": 0.014487, "speed_kmh": 12.2, "sats": "9", "distance_m": 1108.4, "bpm": 151}
+{"type": "fix", "time": 1788000327.0, "lat": 51.4778, "lon": 0.014536, "speed_kmh": 12.2, "sats": "9", "distance_m": 1111.8, "bpm": 152}
+{"type": "fix", "time": 1788000328.0, "lat": 51.4778, "lon": 0.014585, "speed_kmh": 12.2, "sats": "9", "distance_m": 1115.2, "bpm": 153}
+{"type": "fix", "time": 1788000329.0, "lat": 51.4778, "lon": 0.014634, "speed_kmh": 12.2, "sats": "9", "distance_m": 1118.6, "bpm": 147}
+{"type": "fix", "time": 1788000330.0, "lat": 51.4778, "lon": 0.014683, "speed_kmh": 12.2, "sats": "9", "distance_m": 1122.0, "bpm": 148}
+{"type": "hr", "time": 1788000330.0, "bpm": 148}
+{"type": "fix", "time": 1788000331.0, "lat": 51.4778, "lon": 0.014732, "speed_kmh": 12.2, "sats": "9", "distance_m": 1125.4, "bpm": 149}
+{"type": "fix", "time": 1788000332.0, "lat": 51.4778, "lon": 0.014781, "speed_kmh": 12.2, "sats": "9", "distance_m": 1128.8, "bpm": 150}
+{"type": "fix", "time": 1788000333.0, "lat": 51.4778, "lon": 0.01483, "speed_kmh": 12.2, "sats": "9", "distance_m": 1132.2, "bpm": 151}
+{"type": "fix", "time": 1788000334.0, "lat": 51.4778, "lon": 0.014879, "speed_kmh": 12.2, "sats": "9", "distance_m": 1135.6, "bpm": 152}
+{"type": "fix", "time": 1788000335.0, "lat": 51.4778, "lon": 0.014928, "speed_kmh": 12.2, "sats": "9", "distance_m": 1139.0, "bpm": 153}
+{"type": "hr", "time": 1788000335.0, "bpm": 153}
+{"type": "fix", "time": 1788000336.0, "lat": 51.4778, "lon": 0.014977, "speed_kmh": 12.2, "sats": "9", "distance_m": 1142.4, "bpm": 147}
+{"type": "fix", "time": 1788000337.0, "lat": 51.4778, "lon": 0.015026, "speed_kmh": 12.2, "sats": "9", "distance_m": 1145.8, "bpm": 148}
+{"type": "fix", "time": 1788000338.0, "lat": 51.4778, "lon": 0.015075, "speed_kmh": 12.2, "sats": "9", "distance_m": 1149.2, "bpm": 149}
+{"type": "fix", "time": 1788000339.0, "lat": 51.4778, "lon": 0.015124, "speed_kmh": 12.2, "sats": "9", "distance_m": 1152.6, "bpm": 150}
+{"type": "fix", "time": 1788000340.0, "lat": 51.4778, "lon": 0.015173, "speed_kmh": 12.2, "sats": "9", "distance_m": 1156.0, "bpm": 151}
+{"type": "hr", "time": 1788000340.0, "bpm": 151}
+{"type": "fix", "time": 1788000341.0, "lat": 51.4778, "lon": 0.015222, "speed_kmh": 12.2, "sats": "9", "distance_m": 1159.4, "bpm": 152}
+{"type": "fix", "time": 1788000342.0, "lat": 51.4778, "lon": 0.015271, "speed_kmh": 12.2, "sats": "9", "distance_m": 1162.8, "bpm": 153}
+{"type": "fix", "time": 1788000343.0, "lat": 51.4778, "lon": 0.01532, "speed_kmh": 12.2, "sats": "9", "distance_m": 1166.2, "bpm": 147}
+{"type": "fix", "time": 1788000344.0, "lat": 51.4778, "lon": 0.01537, "speed_kmh": 12.2, "sats": "9", "distance_m": 1169.6, "bpm": 148}
+{"type": "fix", "time": 1788000345.0, "lat": 51.4778, "lon": 0.015419, "speed_kmh": 12.2, "sats": "9", "distance_m": 1173.0, "bpm": 149}
+{"type": "hr", "time": 1788000345.0, "bpm": 149}
+{"type": "fix", "time": 1788000346.0, "lat": 51.4778, "lon": 0.015468, "speed_kmh": 12.2, "sats": "9", "distance_m": 1176.4, "bpm": 150}
+{"type": "fix", "time": 1788000347.0, "lat": 51.4778, "lon": 0.015517, "speed_kmh": 12.2, "sats": "9", "distance_m": 1179.8, "bpm": 151}
+{"type": "fix", "time": 1788000348.0, "lat": 51.4778, "lon": 0.015566, "speed_kmh": 12.2, "sats": "9", "distance_m": 1183.2, "bpm": 152}
+{"type": "fix", "time": 1788000349.0, "lat": 51.4778, "lon": 0.015615, "speed_kmh": 12.2, "sats": "9", "distance_m": 1186.6, "bpm": 153}
+{"type": "fix", "time": 1788000350.0, "lat": 51.4778, "lon": 0.015664, "speed_kmh": 12.2, "sats": "9", "distance_m": 1190.0, "bpm": 147}
+{"type": "hr", "time": 1788000350.0, "bpm": 147}
+{"type": "fix", "time": 1788000351.0, "lat": 51.4778, "lon": 0.015713, "speed_kmh": 12.2, "sats": "9", "distance_m": 1193.4, "bpm": 148}
+{"type": "fix", "time": 1788000352.0, "lat": 51.4778, "lon": 0.015762, "speed_kmh": 12.2, "sats": "9", "distance_m": 1196.8, "bpm": 149}
+{"type": "fix", "time": 1788000353.0, "lat": 51.4778, "lon": 0.015811, "speed_kmh": 12.2, "sats": "9", "distance_m": 1200.2, "bpm": 150}
+{"type": "fix", "time": 1788000354.0, "lat": 51.4778, "lon": 0.01586, "speed_kmh": 12.2, "sats": "9", "distance_m": 1203.6, "bpm": 151}
+{"type": "fix", "time": 1788000355.0, "lat": 51.4778, "lon": 0.015909, "speed_kmh": 12.2, "sats": "9", "distance_m": 1207.0, "bpm": 152}
+{"type": "hr", "time": 1788000355.0, "bpm": 152}
+{"type": "fix", "time": 1788000356.0, "lat": 51.4778, "lon": 0.015958, "speed_kmh": 12.2, "sats": "9", "distance_m": 1210.4, "bpm": 153}
+{"type": "fix", "time": 1788000357.0, "lat": 51.4778, "lon": 0.016007, "speed_kmh": 12.2, "sats": "9", "distance_m": 1213.8, "bpm": 147}
+{"type": "fix", "time": 1788000358.0, "lat": 51.4778, "lon": 0.016056, "speed_kmh": 12.2, "sats": "9", "distance_m": 1217.2, "bpm": 148}
+{"type": "fix", "time": 1788000359.0, "lat": 51.4778, "lon": 0.016105, "speed_kmh": 12.2, "sats": "9", "distance_m": 1220.6, "bpm": 149}
+{"type": "fix", "time": 1788000360.0, "lat": 51.4778, "lon": 0.016154, "speed_kmh": 12.2, "sats": "9", "distance_m": 1224.0, "bpm": 150}
+{"type": "hr", "time": 1788000360.0, "bpm": 150}
+{"type": "fix", "time": 1788000361.0, "lat": 51.4778, "lon": 0.016203, "speed_kmh": 12.2, "sats": "9", "distance_m": 1227.4, "bpm": 151}
+{"type": "fix", "time": 1788000362.0, "lat": 51.4778, "lon": 0.016252, "speed_kmh": 12.2, "sats": "9", "distance_m": 1230.8, "bpm": 152}
+{"type": "fix", "time": 1788000363.0, "lat": 51.4778, "lon": 0.016301, "speed_kmh": 12.2, "sats": "9", "distance_m": 1234.2, "bpm": 153}
+{"type": "fix", "time": 1788000364.0, "lat": 51.4778, "lon": 0.01635, "speed_kmh": 12.2, "sats": "9", "distance_m": 1237.6, "bpm": 147}
+{"type": "fix", "time": 1788000365.0, "lat": 51.4778, "lon": 0.016399, "speed_kmh": 12.2, "sats": "9", "distance_m": 1241.0, "bpm": 148}
+{"type": "hr", "time": 1788000365.0, "bpm": 148}
+{"type": "fix", "time": 1788000366.0, "lat": 51.4778, "lon": 0.016448, "speed_kmh": 12.2, "sats": "9", "distance_m": 1244.4, "bpm": 149}
+{"type": "fix", "time": 1788000367.0, "lat": 51.4778, "lon": 0.016497, "speed_kmh": 12.2, "sats": "9", "distance_m": 1247.8, "bpm": 150}
+{"type": "fix", "time": 1788000368.0, "lat": 51.4778, "lon": 0.016546, "speed_kmh": 12.2, "sats": "9", "distance_m": 1251.2, "bpm": 151}
+{"type": "fix", "time": 1788000369.0, "lat": 51.4778, "lon": 0.016596, "speed_kmh": 12.2, "sats": "9", "distance_m": 1254.6, "bpm": 152}
+{"type": "fix", "time": 1788000370.0, "lat": 51.4778, "lon": 0.016645, "speed_kmh": 12.2, "sats": "9", "distance_m": 1258.0, "bpm": 153}
+{"type": "hr", "time": 1788000370.0, "bpm": 153}
+{"type": "fix", "time": 1788000371.0, "lat": 51.4778, "lon": 0.016694, "speed_kmh": 12.2, "sats": "9", "distance_m": 1261.4, "bpm": 147}
+{"type": "fix", "time": 1788000372.0, "lat": 51.4778, "lon": 0.016743, "speed_kmh": 12.2, "sats": "9", "distance_m": 1264.8, "bpm": 148}
+{"type": "fix", "time": 1788000373.0, "lat": 51.4778, "lon": 0.016792, "speed_kmh": 12.2, "sats": "9", "distance_m": 1268.2, "bpm": 149}
+{"type": "fix", "time": 1788000374.0, "lat": 51.4778, "lon": 0.016841, "speed_kmh": 12.2, "sats": "9", "distance_m": 1271.6, "bpm": 150}
+{"type": "fix", "time": 1788000375.0, "lat": 51.4778, "lon": 0.01689, "speed_kmh": 12.2, "sats": "9", "distance_m": 1275.0, "bpm": 151}
+{"type": "hr", "time": 1788000375.0, "bpm": 151}
+{"type": "fix", "time": 1788000376.0, "lat": 51.4778, "lon": 0.016939, "speed_kmh": 12.2, "sats": "9", "distance_m": 1278.4, "bpm": 152}
+{"type": "fix", "time": 1788000377.0, "lat": 51.4778, "lon": 0.016988, "speed_kmh": 12.2, "sats": "9", "distance_m": 1281.8, "bpm": 153}
+{"type": "fix", "time": 1788000378.0, "lat": 51.4778, "lon": 0.017037, "speed_kmh": 12.2, "sats": "9", "distance_m": 1285.2, "bpm": 147}
+{"type": "fix", "time": 1788000379.0, "lat": 51.4778, "lon": 0.017086, "speed_kmh": 12.2, "sats": "9", "distance_m": 1288.6, "bpm": 148}
+{"type": "fix", "time": 1788000380.0, "lat": 51.4778, "lon": 0.017135, "speed_kmh": 12.2, "sats": "9", "distance_m": 1292.0, "bpm": 149}
+{"type": "hr", "time": 1788000380.0, "bpm": 149}
+{"type": "fix", "time": 1788000381.0, "lat": 51.4778, "lon": 0.017184, "speed_kmh": 12.2, "sats": "9", "distance_m": 1295.4, "bpm": 150}
+{"type": "fix", "time": 1788000382.0, "lat": 51.4778, "lon": 0.017233, "speed_kmh": 12.2, "sats": "9", "distance_m": 1298.8, "bpm": 151}
+{"type": "fix", "time": 1788000383.0, "lat": 51.4778, "lon": 0.017282, "speed_kmh": 12.2, "sats": "9", "distance_m": 1302.2, "bpm": 152}
+{"type": "fix", "time": 1788000384.0, "lat": 51.4778, "lon": 0.017331, "speed_kmh": 12.2, "sats": "9", "distance_m": 1305.6, "bpm": 153}
+{"type": "fix", "time": 1788000385.0, "lat": 51.4778, "lon": 0.01738, "speed_kmh": 12.2, "sats": "9", "distance_m": 1309.0, "bpm": 147}
+{"type": "hr", "time": 1788000385.0, "bpm": 147}
+{"type": "fix", "time": 1788000386.0, "lat": 51.4778, "lon": 0.017429, "speed_kmh": 12.2, "sats": "9", "distance_m": 1312.4, "bpm": 148}
+{"type": "fix", "time": 1788000387.0, "lat": 51.4778, "lon": 0.017478, "speed_kmh": 12.2, "sats": "9", "distance_m": 1315.8, "bpm": 149}
+{"type": "fix", "time": 1788000388.0, "lat": 51.4778, "lon": 0.017527, "speed_kmh": 12.2, "sats": "9", "distance_m": 1319.2, "bpm": 150}
+{"type": "fix", "time": 1788000389.0, "lat": 51.4778, "lon": 0.017576, "speed_kmh": 12.2, "sats": "9", "distance_m": 1322.6, "bpm": 151}
+{"type": "fix", "time": 1788000390.0, "lat": 51.4778, "lon": 0.017625, "speed_kmh": 12.2, "sats": "9", "distance_m": 1326.0, "bpm": 152}
+{"type": "hr", "time": 1788000390.0, "bpm": 152}
+{"type": "fix", "time": 1788000391.0, "lat": 51.4778, "lon": 0.017674, "speed_kmh": 12.2, "sats": "9", "distance_m": 1329.4, "bpm": 153}
+{"type": "fix", "time": 1788000392.0, "lat": 51.4778, "lon": 0.017723, "speed_kmh": 12.2, "sats": "9", "distance_m": 1332.8, "bpm": 147}
+{"type": "fix", "time": 1788000393.0, "lat": 51.4778, "lon": 0.017772, "speed_kmh": 12.2, "sats": "9", "distance_m": 1336.2, "bpm": 148}
+{"type": "fix", "time": 1788000394.0, "lat": 51.4778, "lon": 0.017822, "speed_kmh": 12.2, "sats": "9", "distance_m": 1339.6, "bpm": 149}
+{"type": "fix", "time": 1788000395.0, "lat": 51.4778, "lon": 0.017871, "speed_kmh": 12.2, "sats": "9", "distance_m": 1343.0, "bpm": 150}
+{"type": "hr", "time": 1788000395.0, "bpm": 150}
+{"type": "fix", "time": 1788000396.0, "lat": 51.4778, "lon": 0.01792, "speed_kmh": 12.2, "sats": "9", "distance_m": 1346.4, "bpm": 151}
+{"type": "fix", "time": 1788000397.0, "lat": 51.4778, "lon": 0.017969, "speed_kmh": 12.2, "sats": "9", "distance_m": 1349.8, "bpm": 152}
+{"type": "fix", "time": 1788000398.0, "lat": 51.4778, "lon": 0.018018, "speed_kmh": 12.2, "sats": "9", "distance_m": 1353.2, "bpm": 153}
+{"type": "fix", "time": 1788000399.0, "lat": 51.4778, "lon": 0.018067, "speed_kmh": 12.2, "sats": "9", "distance_m": 1356.6, "bpm": 147}
+{"type": "fix", "time": 1788000400.0, "lat": 51.4778, "lon": 0.018116, "speed_kmh": 12.2, "sats": "9", "distance_m": 1360.0, "bpm": 148}
+{"type": "hr", "time": 1788000400.0, "bpm": 148}
+{"type": "fix", "time": 1788000401.0, "lat": 51.4778, "lon": 0.018165, "speed_kmh": 12.2, "sats": "9", "distance_m": 1363.4, "bpm": 149}
+{"type": "fix", "time": 1788000402.0, "lat": 51.4778, "lon": 0.018214, "speed_kmh": 12.2, "sats": "9", "distance_m": 1366.8, "bpm": 150}
+{"type": "fix", "time": 1788000403.0, "lat": 51.4778, "lon": 0.018263, "speed_kmh": 12.2, "sats": "9", "distance_m": 1370.2, "bpm": 151}
+{"type": "fix", "time": 1788000404.0, "lat": 51.4778, "lon": 0.018312, "speed_kmh": 12.2, "sats": "9", "distance_m": 1373.6, "bpm": 152}
+{"type": "fix", "time": 1788000405.0, "lat": 51.4778, "lon": 0.018361, "speed_kmh": 12.2, "sats": "9", "distance_m": 1377.0, "bpm": 153}
+{"type": "hr", "time": 1788000405.0, "bpm": 153}
+{"type": "fix", "time": 1788000406.0, "lat": 51.4778, "lon": 0.01841, "speed_kmh": 12.2, "sats": "9", "distance_m": 1380.4, "bpm": 147}
+{"type": "fix", "time": 1788000407.0, "lat": 51.4778, "lon": 0.018459, "speed_kmh": 12.2, "sats": "9", "distance_m": 1383.8, "bpm": 148}
+{"type": "fix", "time": 1788000408.0, "lat": 51.4778, "lon": 0.018508, "speed_kmh": 12.2, "sats": "9", "distance_m": 1387.2, "bpm": 149}
+{"type": "fix", "time": 1788000409.0, "lat": 51.4778, "lon": 0.018557, "speed_kmh": 12.2, "sats": "9", "distance_m": 1390.6, "bpm": 150}
+{"type": "fix", "time": 1788000410.0, "lat": 51.4778, "lon": 0.018606, "speed_kmh": 12.2, "sats": "9", "distance_m": 1394.0, "bpm": 151}
+{"type": "hr", "time": 1788000410.0, "bpm": 151}
+{"type": "fix", "time": 1788000411.0, "lat": 51.4778, "lon": 0.018655, "speed_kmh": 12.2, "sats": "9", "distance_m": 1397.4, "bpm": 152}
+{"type": "fix", "time": 1788000412.0, "lat": 51.4778, "lon": 0.018704, "speed_kmh": 12.2, "sats": "9", "distance_m": 1400.8, "bpm": 153}
+{"type": "fix", "time": 1788000413.0, "lat": 51.4778, "lon": 0.018753, "speed_kmh": 12.2, "sats": "9", "distance_m": 1404.2, "bpm": 147}
+{"type": "fix", "time": 1788000414.0, "lat": 51.4778, "lon": 0.018802, "speed_kmh": 12.2, "sats": "9", "distance_m": 1407.6, "bpm": 148}
+{"type": "fix", "time": 1788000415.0, "lat": 51.4778, "lon": 0.018851, "speed_kmh": 12.2, "sats": "9", "distance_m": 1411.0, "bpm": 149}
+{"type": "hr", "time": 1788000415.0, "bpm": 149}
+{"type": "fix", "time": 1788000416.0, "lat": 51.4778, "lon": 0.0189, "speed_kmh": 12.2, "sats": "9", "distance_m": 1414.4, "bpm": 150}
+{"type": "fix", "time": 1788000417.0, "lat": 51.4778, "lon": 0.018949, "speed_kmh": 12.2, "sats": "9", "distance_m": 1417.8, "bpm": 151}
+{"type": "fix", "time": 1788000418.0, "lat": 51.4778, "lon": 0.018998, "speed_kmh": 12.2, "sats": "9", "distance_m": 1421.2, "bpm": 152}
+{"type": "fix", "time": 1788000419.0, "lat": 51.4778, "lon": 0.019047, "speed_kmh": 12.2, "sats": "9", "distance_m": 1424.6, "bpm": 153}
+{"type": "fix", "time": 1788000420.0, "lat": 51.4778, "lon": 0.019097, "speed_kmh": 12.2, "sats": "9", "distance_m": 1428.0, "bpm": 147}
+{"type": "hr", "time": 1788000420.0, "bpm": 147}
+{"type": "fix", "time": 1788000421.0, "lat": 51.4778, "lon": 0.019146, "speed_kmh": 12.2, "sats": "9", "distance_m": 1431.4, "bpm": 148}
+{"type": "fix", "time": 1788000422.0, "lat": 51.4778, "lon": 0.019195, "speed_kmh": 12.2, "sats": "9", "distance_m": 1434.8, "bpm": 149}
+{"type": "fix", "time": 1788000423.0, "lat": 51.4778, "lon": 0.019244, "speed_kmh": 12.2, "sats": "9", "distance_m": 1438.2, "bpm": 150}
+{"type": "fix", "time": 1788000424.0, "lat": 51.4778, "lon": 0.019293, "speed_kmh": 12.2, "sats": "9", "distance_m": 1441.6, "bpm": 151}
+{"type": "fix", "time": 1788000425.0, "lat": 51.4778, "lon": 0.019342, "speed_kmh": 12.2, "sats": "9", "distance_m": 1445.0, "bpm": 152}
+{"type": "hr", "time": 1788000425.0, "bpm": 152}
+{"type": "fix", "time": 1788000426.0, "lat": 51.4778, "lon": 0.019391, "speed_kmh": 12.2, "sats": "9", "distance_m": 1448.4, "bpm": 153}
+{"type": "fix", "time": 1788000427.0, "lat": 51.4778, "lon": 0.01944, "speed_kmh": 12.2, "sats": "9", "distance_m": 1451.8, "bpm": 147}
+{"type": "fix", "time": 1788000428.0, "lat": 51.4778, "lon": 0.019489, "speed_kmh": 12.2, "sats": "9", "distance_m": 1455.2, "bpm": 148}
+{"type": "fix", "time": 1788000429.0, "lat": 51.4778, "lon": 0.019538, "speed_kmh": 12.2, "sats": "9", "distance_m": 1458.6, "bpm": 149}
+{"type": "fix", "time": 1788000430.0, "lat": 51.4778, "lon": 0.019587, "speed_kmh": 12.2, "sats": "9", "distance_m": 1462.0, "bpm": 150}
+{"type": "hr", "time": 1788000430.0, "bpm": 150}
+{"type": "fix", "time": 1788000431.0, "lat": 51.4778, "lon": 0.019636, "speed_kmh": 12.2, "sats": "9", "distance_m": 1465.4, "bpm": 151}
+{"type": "fix", "time": 1788000432.0, "lat": 51.4778, "lon": 0.019685, "speed_kmh": 12.2, "sats": "9", "distance_m": 1468.8, "bpm": 152}
+{"type": "fix", "time": 1788000433.0, "lat": 51.4778, "lon": 0.019734, "speed_kmh": 12.2, "sats": "9", "distance_m": 1472.2, "bpm": 153}
+{"type": "fix", "time": 1788000434.0, "lat": 51.4778, "lon": 0.019783, "speed_kmh": 12.2, "sats": "9", "distance_m": 1475.6, "bpm": 147}
+{"type": "fix", "time": 1788000435.0, "lat": 51.4778, "lon": 0.019832, "speed_kmh": 12.2, "sats": "9", "distance_m": 1479.0, "bpm": 148}
+{"type": "hr", "time": 1788000435.0, "bpm": 148}
+{"type": "fix", "time": 1788000436.0, "lat": 51.4778, "lon": 0.019881, "speed_kmh": 12.2, "sats": "9", "distance_m": 1482.4, "bpm": 149}
+{"type": "fix", "time": 1788000437.0, "lat": 51.4778, "lon": 0.01993, "speed_kmh": 12.2, "sats": "9", "distance_m": 1485.8, "bpm": 150}
+{"type": "fix", "time": 1788000438.0, "lat": 51.4778, "lon": 0.019979, "speed_kmh": 12.2, "sats": "9", "distance_m": 1489.2, "bpm": 151}
+{"type": "fix", "time": 1788000439.0, "lat": 51.4778, "lon": 0.020028, "speed_kmh": 12.2, "sats": "9", "distance_m": 1492.6, "bpm": 152}
+{"type": "fix", "time": 1788000440.0, "lat": 51.4778, "lon": 0.020077, "speed_kmh": 12.2, "sats": "9", "distance_m": 1496.0, "bpm": 153}
+{"type": "hr", "time": 1788000440.0, "bpm": 153}
+{"type": "fix", "time": 1788000441.0, "lat": 51.4778, "lon": 0.020126, "speed_kmh": 12.2, "sats": "9", "distance_m": 1499.4, "bpm": 147}
+{"type": "fix", "time": 1788000442.0, "lat": 51.4778, "lon": 0.020175, "speed_kmh": 12.2, "sats": "9", "distance_m": 1502.8, "bpm": 148}
+{"type": "fix", "time": 1788000443.0, "lat": 51.4778, "lon": 0.020224, "speed_kmh": 12.2, "sats": "9", "distance_m": 1506.2, "bpm": 149}
+{"type": "fix", "time": 1788000444.0, "lat": 51.4778, "lon": 0.020273, "speed_kmh": 12.2, "sats": "9", "distance_m": 1509.6, "bpm": 150}
+{"type": "fix", "time": 1788000445.0, "lat": 51.4778, "lon": 0.020323, "speed_kmh": 12.2, "sats": "9", "distance_m": 1513.0, "bpm": 151}
+{"type": "hr", "time": 1788000445.0, "bpm": 151}
+{"type": "fix", "time": 1788000446.0, "lat": 51.4778, "lon": 0.020372, "speed_kmh": 12.2, "sats": "9", "distance_m": 1516.4, "bpm": 152}
+{"type": "fix", "time": 1788000447.0, "lat": 51.4778, "lon": 0.020421, "speed_kmh": 12.2, "sats": "9", "distance_m": 1519.8, "bpm": 153}
+{"type": "fix", "time": 1788000448.0, "lat": 51.4778, "lon": 0.02047, "speed_kmh": 12.2, "sats": "9", "distance_m": 1523.2, "bpm": 147}
+{"type": "fix", "time": 1788000449.0, "lat": 51.4778, "lon": 0.020519, "speed_kmh": 12.2, "sats": "9", "distance_m": 1526.6, "bpm": 148}
+{"type": "fix", "time": 1788000450.0, "lat": 51.4778, "lon": 0.020568, "speed_kmh": 12.2, "sats": "9", "distance_m": 1530.0, "bpm": 149}
+{"type": "hr", "time": 1788000450.0, "bpm": 149}
+{"type": "fix", "time": 1788000451.0, "lat": 51.4778, "lon": 0.020617, "speed_kmh": 12.2, "sats": "9", "distance_m": 1533.4, "bpm": 150}
+{"type": "fix", "time": 1788000452.0, "lat": 51.4778, "lon": 0.020666, "speed_kmh": 12.2, "sats": "9", "distance_m": 1536.8, "bpm": 151}
+{"type": "fix", "time": 1788000453.0, "lat": 51.4778, "lon": 0.020715, "speed_kmh": 12.2, "sats": "9", "distance_m": 1540.2, "bpm": 152}
+{"type": "fix", "time": 1788000454.0, "lat": 51.4778, "lon": 0.020764, "speed_kmh": 12.2, "sats": "9", "distance_m": 1543.6, "bpm": 153}
+{"type": "fix", "time": 1788000455.0, "lat": 51.4778, "lon": 0.020813, "speed_kmh": 12.2, "sats": "9", "distance_m": 1547.0, "bpm": 147}
+{"type": "hr", "time": 1788000455.0, "bpm": 147}
+{"type": "fix", "time": 1788000456.0, "lat": 51.4778, "lon": 0.020862, "speed_kmh": 12.2, "sats": "9", "distance_m": 1550.4, "bpm": 148}
+{"type": "fix", "time": 1788000457.0, "lat": 51.4778, "lon": 0.020911, "speed_kmh": 12.2, "sats": "9", "distance_m": 1553.8, "bpm": 149}
+{"type": "fix", "time": 1788000458.0, "lat": 51.4778, "lon": 0.02096, "speed_kmh": 12.2, "sats": "9", "distance_m": 1557.2, "bpm": 150}
+{"type": "fix", "time": 1788000459.0, "lat": 51.4778, "lon": 0.021009, "speed_kmh": 12.2, "sats": "9", "distance_m": 1560.6, "bpm": 151}
+{"type": "fix", "time": 1788000460.0, "lat": 51.4778, "lon": 0.021058, "speed_kmh": 12.2, "sats": "9", "distance_m": 1564.0, "bpm": 152}
+{"type": "hr", "time": 1788000460.0, "bpm": 152}
+{"type": "fix", "time": 1788000461.0, "lat": 51.4778, "lon": 0.021107, "speed_kmh": 12.2, "sats": "9", "distance_m": 1567.4, "bpm": 153}
+{"type": "fix", "time": 1788000462.0, "lat": 51.4778, "lon": 0.021156, "speed_kmh": 12.2, "sats": "9", "distance_m": 1570.8, "bpm": 147}
+{"type": "fix", "time": 1788000463.0, "lat": 51.4778, "lon": 0.021205, "speed_kmh": 12.2, "sats": "9", "distance_m": 1574.2, "bpm": 148}
+{"type": "fix", "time": 1788000464.0, "lat": 51.4778, "lon": 0.021254, "speed_kmh": 12.2, "sats": "9", "distance_m": 1577.6, "bpm": 149}
+{"type": "fix", "time": 1788000465.0, "lat": 51.4778, "lon": 0.021303, "speed_kmh": 12.2, "sats": "9", "distance_m": 1581.0, "bpm": 150}
+{"type": "hr", "time": 1788000465.0, "bpm": 150}
+{"type": "fix", "time": 1788000466.0, "lat": 51.4778, "lon": 0.021352, "speed_kmh": 12.2, "sats": "9", "distance_m": 1584.4, "bpm": 151}
+{"type": "fix", "time": 1788000467.0, "lat": 51.4778, "lon": 0.021401, "speed_kmh": 12.2, "sats": "9", "distance_m": 1587.8, "bpm": 152}
+{"type": "fix", "time": 1788000468.0, "lat": 51.4778, "lon": 0.02145, "speed_kmh": 12.2, "sats": "9", "distance_m": 1591.2, "bpm": 153}
+{"type": "fix", "time": 1788000469.0, "lat": 51.4778, "lon": 0.021499, "speed_kmh": 12.2, "sats": "9", "distance_m": 1594.6, "bpm": 147}
+{"type": "fix", "time": 1788000470.0, "lat": 51.4778, "lon": 0.021548, "speed_kmh": 12.2, "sats": "9", "distance_m": 1598.0, "bpm": 148}
+{"type": "hr", "time": 1788000470.0, "bpm": 148}
+{"type": "fix", "time": 1788000471.0, "lat": 51.4778, "lon": 0.021598, "speed_kmh": 12.2, "sats": "9", "distance_m": 1601.4, "bpm": 149}
+{"type": "fix", "time": 1788000472.0, "lat": 51.4778, "lon": 0.021647, "speed_kmh": 12.2, "sats": "9", "distance_m": 1604.8, "bpm": 150}
+{"type": "fix", "time": 1788000473.0, "lat": 51.4778, "lon": 0.021696, "speed_kmh": 12.2, "sats": "9", "distance_m": 1608.2, "bpm": 151}
+{"type": "fix", "time": 1788000474.0, "lat": 51.4778, "lon": 0.021745, "speed_kmh": 12.2, "sats": "9", "distance_m": 1611.6, "bpm": 152}
+{"type": "fix", "time": 1788000475.0, "lat": 51.4778, "lon": 0.021794, "speed_kmh": 12.2, "sats": "9", "distance_m": 1615.0, "bpm": 153}
+{"type": "hr", "time": 1788000475.0, "bpm": 153}
+{"type": "fix", "time": 1788000476.0, "lat": 51.4778, "lon": 0.021843, "speed_kmh": 12.2, "sats": "9", "distance_m": 1618.4, "bpm": 147}
+{"type": "fix", "time": 1788000477.0, "lat": 51.4778, "lon": 0.021892, "speed_kmh": 12.2, "sats": "9", "distance_m": 1621.8, "bpm": 148}
+{"type": "fix", "time": 1788000478.0, "lat": 51.4778, "lon": 0.021941, "speed_kmh": 12.2, "sats": "9", "distance_m": 1625.2, "bpm": 149}
+{"type": "fix", "time": 1788000479.0, "lat": 51.4778, "lon": 0.02199, "speed_kmh": 12.2, "sats": "9", "distance_m": 1628.6, "bpm": 150}
+{"type": "fix", "time": 1788000480.0, "lat": 51.4778, "lon": 0.022039, "speed_kmh": 12.2, "sats": "9", "distance_m": 1632.0, "bpm": 151}
+{"type": "hr", "time": 1788000480.0, "bpm": 151}
+{"type": "fix", "time": 1788000481.0, "lat": 51.4778, "lon": 0.022088, "speed_kmh": 12.2, "sats": "9", "distance_m": 1635.4, "bpm": 152}
+{"type": "fix", "time": 1788000482.0, "lat": 51.4778, "lon": 0.022137, "speed_kmh": 12.2, "sats": "9", "distance_m": 1638.8, "bpm": 153}
+{"type": "fix", "time": 1788000483.0, "lat": 51.4778, "lon": 0.022186, "speed_kmh": 12.2, "sats": "9", "distance_m": 1642.2, "bpm": 147}
+{"type": "fix", "time": 1788000484.0, "lat": 51.4778, "lon": 0.022235, "speed_kmh": 12.2, "sats": "9", "distance_m": 1645.6, "bpm": 148}
+{"type": "fix", "time": 1788000485.0, "lat": 51.4778, "lon": 0.022284, "speed_kmh": 12.2, "sats": "9", "distance_m": 1649.0, "bpm": 149}
+{"type": "hr", "time": 1788000485.0, "bpm": 149}
+{"type": "fix", "time": 1788000486.0, "lat": 51.4778, "lon": 0.022333, "speed_kmh": 12.2, "sats": "9", "distance_m": 1652.4, "bpm": 150}
+{"type": "fix", "time": 1788000487.0, "lat": 51.4778, "lon": 0.022382, "speed_kmh": 12.2, "sats": "9", "distance_m": 1655.8, "bpm": 151}
+{"type": "fix", "time": 1788000488.0, "lat": 51.4778, "lon": 0.022431, "speed_kmh": 12.2, "sats": "9", "distance_m": 1659.2, "bpm": 152}
+{"type": "fix", "time": 1788000489.0, "lat": 51.4778, "lon": 0.02248, "speed_kmh": 12.2, "sats": "9", "distance_m": 1662.6, "bpm": 153}
+{"type": "fix", "time": 1788000490.0, "lat": 51.4778, "lon": 0.022529, "speed_kmh": 12.2, "sats": "9", "distance_m": 1666.0, "bpm": 147}
+{"type": "hr", "time": 1788000490.0, "bpm": 147}
+{"type": "fix", "time": 1788000491.0, "lat": 51.4778, "lon": 0.022578, "speed_kmh": 12.2, "sats": "9", "distance_m": 1669.4, "bpm": 148}
+{"type": "fix", "time": 1788000492.0, "lat": 51.4778, "lon": 0.022627, "speed_kmh": 12.2, "sats": "9", "distance_m": 1672.8, "bpm": 149}
+{"type": "fix", "time": 1788000493.0, "lat": 51.4778, "lon": 0.022676, "speed_kmh": 12.2, "sats": "9", "distance_m": 1676.2, "bpm": 150}
+{"type": "fix", "time": 1788000494.0, "lat": 51.4778, "lon": 0.022725, "speed_kmh": 12.2, "sats": "9", "distance_m": 1679.6, "bpm": 151}
+{"type": "fix", "time": 1788000495.0, "lat": 51.4778, "lon": 0.022774, "speed_kmh": 12.2, "sats": "9", "distance_m": 1683.0, "bpm": 152}
+{"type": "hr", "time": 1788000495.0, "bpm": 152}
+{"type": "fix", "time": 1788000496.0, "lat": 51.4778, "lon": 0.022824, "speed_kmh": 12.2, "sats": "9", "distance_m": 1686.4, "bpm": 153}
+{"type": "fix", "time": 1788000497.0, "lat": 51.4778, "lon": 0.022873, "speed_kmh": 12.2, "sats": "9", "distance_m": 1689.8, "bpm": 147}
+{"type": "fix", "time": 1788000498.0, "lat": 51.4778, "lon": 0.022922, "speed_kmh": 12.2, "sats": "9", "distance_m": 1693.2, "bpm": 148}
+{"type": "fix", "time": 1788000499.0, "lat": 51.4778, "lon": 0.022971, "speed_kmh": 12.2, "sats": "9", "distance_m": 1696.6, "bpm": 149}
+{"type": "fix", "time": 1788000500.0, "lat": 51.4778, "lon": 0.02302, "speed_kmh": 12.2, "sats": "9", "distance_m": 1700.0, "bpm": 150}
+{"type": "hr", "time": 1788000500.0, "bpm": 150}
+{"type": "fix", "time": 1788000501.0, "lat": 51.4778, "lon": 0.023069, "speed_kmh": 12.2, "sats": "9", "distance_m": 1703.4, "bpm": 151}
+{"type": "fix", "time": 1788000502.0, "lat": 51.4778, "lon": 0.023118, "speed_kmh": 12.2, "sats": "9", "distance_m": 1706.8, "bpm": 152}
+{"type": "fix", "time": 1788000503.0, "lat": 51.4778, "lon": 0.023167, "speed_kmh": 12.2, "sats": "9", "distance_m": 1710.2, "bpm": 153}
+{"type": "fix", "time": 1788000504.0, "lat": 51.4778, "lon": 0.023216, "speed_kmh": 12.2, "sats": "9", "distance_m": 1713.6, "bpm": 147}
+{"type": "fix", "time": 1788000505.0, "lat": 51.4778, "lon": 0.023265, "speed_kmh": 12.2, "sats": "9", "distance_m": 1717.0, "bpm": 148}
+{"type": "hr", "time": 1788000505.0, "bpm": 148}
+{"type": "fix", "time": 1788000506.0, "lat": 51.4778, "lon": 0.023314, "speed_kmh": 12.2, "sats": "9", "distance_m": 1720.4, "bpm": 149}
+{"type": "fix", "time": 1788000507.0, "lat": 51.4778, "lon": 0.023363, "speed_kmh": 12.2, "sats": "9", "distance_m": 1723.8, "bpm": 150}
+{"type": "fix", "time": 1788000508.0, "lat": 51.4778, "lon": 0.023412, "speed_kmh": 12.2, "sats": "9", "distance_m": 1727.2, "bpm": 151}
+{"type": "fix", "time": 1788000509.0, "lat": 51.4778, "lon": 0.023461, "speed_kmh": 12.2, "sats": "9", "distance_m": 1730.6, "bpm": 152}
+{"type": "fix", "time": 1788000510.0, "lat": 51.4778, "lon": 0.02351, "speed_kmh": 12.2, "sats": "9", "distance_m": 1734.0, "bpm": 153}
+{"type": "hr", "time": 1788000510.0, "bpm": 153}
+{"type": "fix", "time": 1788000511.0, "lat": 51.4778, "lon": 0.023559, "speed_kmh": 12.2, "sats": "9", "distance_m": 1737.4, "bpm": 147}
+{"type": "fix", "time": 1788000512.0, "lat": 51.4778, "lon": 0.023608, "speed_kmh": 12.2, "sats": "9", "distance_m": 1740.8, "bpm": 148}
+{"type": "fix", "time": 1788000513.0, "lat": 51.4778, "lon": 0.023657, "speed_kmh": 12.2, "sats": "9", "distance_m": 1744.2, "bpm": 149}
+{"type": "fix", "time": 1788000514.0, "lat": 51.4778, "lon": 0.023706, "speed_kmh": 12.2, "sats": "9", "distance_m": 1747.6, "bpm": 150}
+{"type": "fix", "time": 1788000515.0, "lat": 51.4778, "lon": 0.023755, "speed_kmh": 12.2, "sats": "9", "distance_m": 1751.0, "bpm": 151}
+{"type": "hr", "time": 1788000515.0, "bpm": 151}
+{"type": "fix", "time": 1788000516.0, "lat": 51.4778, "lon": 0.023804, "speed_kmh": 12.2, "sats": "9", "distance_m": 1754.4, "bpm": 152}
+{"type": "fix", "time": 1788000517.0, "lat": 51.4778, "lon": 0.023853, "speed_kmh": 12.2, "sats": "9", "distance_m": 1757.8, "bpm": 153}
+{"type": "fix", "time": 1788000518.0, "lat": 51.4778, "lon": 0.023902, "speed_kmh": 12.2, "sats": "9", "distance_m": 1761.2, "bpm": 147}
+{"type": "fix", "time": 1788000519.0, "lat": 51.4778, "lon": 0.023951, "speed_kmh": 12.2, "sats": "9", "distance_m": 1764.6, "bpm": 148}
+{"type": "fix", "time": 1788000520.0, "lat": 51.4778, "lon": 0.024, "speed_kmh": 12.2, "sats": "9", "distance_m": 1768.0, "bpm": 149}
+{"type": "hr", "time": 1788000520.0, "bpm": 149}
+{"type": "fix", "time": 1788000521.0, "lat": 51.4778, "lon": 0.02405, "speed_kmh": 12.2, "sats": "9", "distance_m": 1771.4, "bpm": 150}
+{"type": "fix", "time": 1788000522.0, "lat": 51.4778, "lon": 0.024099, "speed_kmh": 12.2, "sats": "9", "distance_m": 1774.8, "bpm": 151}
+{"type": "fix", "time": 1788000523.0, "lat": 51.4778, "lon": 0.024148, "speed_kmh": 12.2, "sats": "9", "distance_m": 1778.2, "bpm": 152}
+{"type": "fix", "time": 1788000524.0, "lat": 51.4778, "lon": 0.024197, "speed_kmh": 12.2, "sats": "9", "distance_m": 1781.6, "bpm": 153}
+{"type": "fix", "time": 1788000525.0, "lat": 51.4778, "lon": 0.024246, "speed_kmh": 12.2, "sats": "9", "distance_m": 1785.0, "bpm": 147}
+{"type": "hr", "time": 1788000525.0, "bpm": 147}
+{"type": "fix", "time": 1788000526.0, "lat": 51.4778, "lon": 0.024295, "speed_kmh": 12.2, "sats": "9", "distance_m": 1788.4, "bpm": 148}
+{"type": "fix", "time": 1788000527.0, "lat": 51.4778, "lon": 0.024344, "speed_kmh": 12.2, "sats": "9", "distance_m": 1791.8, "bpm": 149}
+{"type": "fix", "time": 1788000528.0, "lat": 51.4778, "lon": 0.024393, "speed_kmh": 12.2, "sats": "9", "distance_m": 1795.2, "bpm": 150}
+{"type": "fix", "time": 1788000529.0, "lat": 51.4778, "lon": 0.024442, "speed_kmh": 12.2, "sats": "9", "distance_m": 1798.6, "bpm": 151}
+{"type": "fix", "time": 1788000530.0, "lat": 51.4778, "lon": 0.024491, "speed_kmh": 12.2, "sats": "9", "distance_m": 1802.0, "bpm": 152}
+{"type": "hr", "time": 1788000530.0, "bpm": 152}
+{"type": "fix", "time": 1788000531.0, "lat": 51.4778, "lon": 0.02454, "speed_kmh": 12.2, "sats": "9", "distance_m": 1805.4, "bpm": 153}
+{"type": "fix", "time": 1788000532.0, "lat": 51.4778, "lon": 0.024589, "speed_kmh": 12.2, "sats": "9", "distance_m": 1808.8, "bpm": 147}
+{"type": "fix", "time": 1788000533.0, "lat": 51.4778, "lon": 0.024638, "speed_kmh": 12.2, "sats": "9", "distance_m": 1812.2, "bpm": 148}
+{"type": "fix", "time": 1788000534.0, "lat": 51.4778, "lon": 0.024687, "speed_kmh": 12.2, "sats": "9", "distance_m": 1815.6, "bpm": 149}
+{"type": "fix", "time": 1788000535.0, "lat": 51.4778, "lon": 0.024736, "speed_kmh": 12.2, "sats": "9", "distance_m": 1819.0, "bpm": 150}
+{"type": "hr", "time": 1788000535.0, "bpm": 150}
+{"type": "fix", "time": 1788000536.0, "lat": 51.4778, "lon": 0.024785, "speed_kmh": 12.2, "sats": "9", "distance_m": 1822.4, "bpm": 151}
+{"type": "fix", "time": 1788000537.0, "lat": 51.4778, "lon": 0.024834, "speed_kmh": 12.2, "sats": "9", "distance_m": 1825.8, "bpm": 152}
+{"type": "fix", "time": 1788000538.0, "lat": 51.4778, "lon": 0.024883, "speed_kmh": 12.2, "sats": "9", "distance_m": 1829.2, "bpm": 153}
+{"type": "fix", "time": 1788000539.0, "lat": 51.4778, "lon": 0.024932, "speed_kmh": 12.2, "sats": "9", "distance_m": 1832.6, "bpm": 147}
+{"type": "fix", "time": 1788000540.0, "lat": 51.4778, "lon": 0.024981, "speed_kmh": 12.2, "sats": "9", "distance_m": 1836.0, "bpm": 148}
+{"type": "hr", "time": 1788000540.0, "bpm": 148}
+{"type": "fix", "time": 1788000541.0, "lat": 51.4778, "lon": 0.02503, "speed_kmh": 12.2, "sats": "9", "distance_m": 1839.4, "bpm": 149}
+{"type": "fix", "time": 1788000542.0, "lat": 51.4778, "lon": 0.025079, "speed_kmh": 12.2, "sats": "9", "distance_m": 1842.8, "bpm": 150}
+{"type": "fix", "time": 1788000543.0, "lat": 51.4778, "lon": 0.025128, "speed_kmh": 12.2, "sats": "9", "distance_m": 1846.2, "bpm": 151}
+{"type": "fix", "time": 1788000544.0, "lat": 51.4778, "lon": 0.025177, "speed_kmh": 12.2, "sats": "9", "distance_m": 1849.6, "bpm": 152}
+{"type": "fix", "time": 1788000545.0, "lat": 51.4778, "lon": 0.025226, "speed_kmh": 12.2, "sats": "9", "distance_m": 1853.0, "bpm": 153}
+{"type": "hr", "time": 1788000545.0, "bpm": 153}
+{"type": "fix", "time": 1788000546.0, "lat": 51.4778, "lon": 0.025275, "speed_kmh": 12.2, "sats": "9", "distance_m": 1856.4, "bpm": 147}
+{"type": "fix", "time": 1788000547.0, "lat": 51.4778, "lon": 0.025325, "speed_kmh": 12.2, "sats": "9", "distance_m": 1859.8, "bpm": 148}
+{"type": "fix", "time": 1788000548.0, "lat": 51.4778, "lon": 0.025374, "speed_kmh": 12.2, "sats": "9", "distance_m": 1863.2, "bpm": 149}
+{"type": "fix", "time": 1788000549.0, "lat": 51.4778, "lon": 0.025423, "speed_kmh": 12.2, "sats": "9", "distance_m": 1866.6, "bpm": 150}
+{"type": "fix", "time": 1788000550.0, "lat": 51.4778, "lon": 0.025472, "speed_kmh": 12.2, "sats": "9", "distance_m": 1870.0, "bpm": 151}
+{"type": "hr", "time": 1788000550.0, "bpm": 151}
+{"type": "fix", "time": 1788000551.0, "lat": 51.4778, "lon": 0.025521, "speed_kmh": 12.2, "sats": "9", "distance_m": 1873.4, "bpm": 152}
+{"type": "fix", "time": 1788000552.0, "lat": 51.4778, "lon": 0.02557, "speed_kmh": 12.2, "sats": "9", "distance_m": 1876.8, "bpm": 153}
+{"type": "fix", "time": 1788000553.0, "lat": 51.4778, "lon": 0.025619, "speed_kmh": 12.2, "sats": "9", "distance_m": 1880.2, "bpm": 147}
+{"type": "fix", "time": 1788000554.0, "lat": 51.4778, "lon": 0.025668, "speed_kmh": 12.2, "sats": "9", "distance_m": 1883.6, "bpm": 148}
+{"type": "fix", "time": 1788000555.0, "lat": 51.4778, "lon": 0.025717, "speed_kmh": 12.2, "sats": "9", "distance_m": 1887.0, "bpm": 149}
+{"type": "hr", "time": 1788000555.0, "bpm": 149}
+{"type": "fix", "time": 1788000556.0, "lat": 51.4778, "lon": 0.025766, "speed_kmh": 12.2, "sats": "9", "distance_m": 1890.4, "bpm": 150}
+{"type": "fix", "time": 1788000557.0, "lat": 51.4778, "lon": 0.025815, "speed_kmh": 12.2, "sats": "9", "distance_m": 1893.8, "bpm": 151}
+{"type": "fix", "time": 1788000558.0, "lat": 51.4778, "lon": 0.025864, "speed_kmh": 12.2, "sats": "9", "distance_m": 1897.2, "bpm": 152}
+{"type": "fix", "time": 1788000559.0, "lat": 51.4778, "lon": 0.025913, "speed_kmh": 12.2, "sats": "9", "distance_m": 1900.6, "bpm": 153}
+{"type": "fix", "time": 1788000560.0, "lat": 51.4778, "lon": 0.025962, "speed_kmh": 12.2, "sats": "9", "distance_m": 1904.0, "bpm": 147}
+{"type": "hr", "time": 1788000560.0, "bpm": 147}
+{"type": "fix", "time": 1788000561.0, "lat": 51.4778, "lon": 0.026011, "speed_kmh": 12.2, "sats": "9", "distance_m": 1907.4, "bpm": 148}
+{"type": "fix", "time": 1788000562.0, "lat": 51.4778, "lon": 0.02606, "speed_kmh": 12.2, "sats": "9", "distance_m": 1910.8, "bpm": 149}
+{"type": "fix", "time": 1788000563.0, "lat": 51.4778, "lon": 0.026109, "speed_kmh": 12.2, "sats": "9", "distance_m": 1914.2, "bpm": 150}
+{"type": "fix", "time": 1788000564.0, "lat": 51.4778, "lon": 0.026158, "speed_kmh": 12.2, "sats": "9", "distance_m": 1917.6, "bpm": 151}
+{"type": "fix", "time": 1788000565.0, "lat": 51.4778, "lon": 0.026207, "speed_kmh": 12.2, "sats": "9", "distance_m": 1921.0, "bpm": 152}
+{"type": "hr", "time": 1788000565.0, "bpm": 152}
+{"type": "fix", "time": 1788000566.0, "lat": 51.4778, "lon": 0.026256, "speed_kmh": 12.2, "sats": "9", "distance_m": 1924.4, "bpm": 153}
+{"type": "fix", "time": 1788000567.0, "lat": 51.4778, "lon": 0.026305, "speed_kmh": 12.2, "sats": "9", "distance_m": 1927.8, "bpm": 147}
+{"type": "fix", "time": 1788000568.0, "lat": 51.4778, "lon": 0.026354, "speed_kmh": 12.2, "sats": "9", "distance_m": 1931.2, "bpm": 148}
+{"type": "fix", "time": 1788000569.0, "lat": 51.4778, "lon": 0.026403, "speed_kmh": 12.2, "sats": "9", "distance_m": 1934.6, "bpm": 149}
+{"type": "fix", "time": 1788000570.0, "lat": 51.4778, "lon": 0.026452, "speed_kmh": 12.2, "sats": "9", "distance_m": 1938.0, "bpm": 150}
+{"type": "hr", "time": 1788000570.0, "bpm": 150}
+{"type": "fix", "time": 1788000571.0, "lat": 51.4778, "lon": 0.026501, "speed_kmh": 12.2, "sats": "9", "distance_m": 1941.4, "bpm": 151}
+{"type": "fix", "time": 1788000572.0, "lat": 51.4778, "lon": 0.026551, "speed_kmh": 12.2, "sats": "9", "distance_m": 1944.8, "bpm": 152}
+{"type": "fix", "time": 1788000573.0, "lat": 51.4778, "lon": 0.0266, "speed_kmh": 12.2, "sats": "9", "distance_m": 1948.2, "bpm": 153}
+{"type": "fix", "time": 1788000574.0, "lat": 51.4778, "lon": 0.026649, "speed_kmh": 12.2, "sats": "9", "distance_m": 1951.6, "bpm": 147}
+{"type": "fix", "time": 1788000575.0, "lat": 51.4778, "lon": 0.026698, "speed_kmh": 12.2, "sats": "9", "distance_m": 1955.0, "bpm": 148}
+{"type": "hr", "time": 1788000575.0, "bpm": 148}
+{"type": "fix", "time": 1788000576.0, "lat": 51.4778, "lon": 0.026747, "speed_kmh": 12.2, "sats": "9", "distance_m": 1958.4, "bpm": 149}
+{"type": "fix", "time": 1788000577.0, "lat": 51.4778, "lon": 0.026796, "speed_kmh": 12.2, "sats": "9", "distance_m": 1961.8, "bpm": 150}
+{"type": "fix", "time": 1788000578.0, "lat": 51.4778, "lon": 0.026845, "speed_kmh": 12.2, "sats": "9", "distance_m": 1965.2, "bpm": 151}
+{"type": "fix", "time": 1788000579.0, "lat": 51.4778, "lon": 0.026894, "speed_kmh": 12.2, "sats": "9", "distance_m": 1968.6, "bpm": 152}
+{"type": "fix", "time": 1788000580.0, "lat": 51.4778, "lon": 0.026943, "speed_kmh": 12.2, "sats": "9", "distance_m": 1972.0, "bpm": 153}
+{"type": "hr", "time": 1788000580.0, "bpm": 153}
+{"type": "fix", "time": 1788000581.0, "lat": 51.4778, "lon": 0.026992, "speed_kmh": 12.2, "sats": "9", "distance_m": 1975.4, "bpm": 147}
+{"type": "fix", "time": 1788000582.0, "lat": 51.4778, "lon": 0.027041, "speed_kmh": 12.2, "sats": "9", "distance_m": 1978.8, "bpm": 148}
+{"type": "fix", "time": 1788000583.0, "lat": 51.4778, "lon": 0.02709, "speed_kmh": 12.2, "sats": "9", "distance_m": 1982.2, "bpm": 149}
+{"type": "fix", "time": 1788000584.0, "lat": 51.4778, "lon": 0.027139, "speed_kmh": 12.2, "sats": "9", "distance_m": 1985.6, "bpm": 150}
+{"type": "fix", "time": 1788000585.0, "lat": 51.4778, "lon": 0.027188, "speed_kmh": 12.2, "sats": "9", "distance_m": 1989.0, "bpm": 151}
+{"type": "hr", "time": 1788000585.0, "bpm": 151}
+{"type": "fix", "time": 1788000586.0, "lat": 51.4778, "lon": 0.027237, "speed_kmh": 12.2, "sats": "9", "distance_m": 1992.4, "bpm": 152}
+{"type": "fix", "time": 1788000587.0, "lat": 51.4778, "lon": 0.027286, "speed_kmh": 12.2, "sats": "9", "distance_m": 1995.8, "bpm": 153}
+{"type": "fix", "time": 1788000588.0, "lat": 51.4778, "lon": 0.027335, "speed_kmh": 12.2, "sats": "9", "distance_m": 1999.2, "bpm": 147}
+{"type": "fix", "time": 1788000589.0, "lat": 51.4778, "lon": 0.027384, "speed_kmh": 12.2, "sats": "9", "distance_m": 2002.6, "bpm": 148}
+{"type": "fix", "time": 1788000590.0, "lat": 51.4778, "lon": 0.027433, "speed_kmh": 12.2, "sats": "9", "distance_m": 2006.0, "bpm": 149}
+{"type": "hr", "time": 1788000590.0, "bpm": 149}
+{"type": "fix", "time": 1788000591.0, "lat": 51.4778, "lon": 0.027482, "speed_kmh": 12.2, "sats": "9", "distance_m": 2009.4, "bpm": 150}
+{"type": "fix", "time": 1788000592.0, "lat": 51.4778, "lon": 0.027531, "speed_kmh": 12.2, "sats": "9", "distance_m": 2012.8, "bpm": 151}
+{"type": "fix", "time": 1788000593.0, "lat": 51.4778, "lon": 0.02758, "speed_kmh": 12.2, "sats": "9", "distance_m": 2016.2, "bpm": 152}
+{"type": "fix", "time": 1788000594.0, "lat": 51.4778, "lon": 0.027629, "speed_kmh": 12.2, "sats": "9", "distance_m": 2019.6, "bpm": 153}
+{"type": "fix", "time": 1788000595.0, "lat": 51.4778, "lon": 0.027678, "speed_kmh": 12.2, "sats": "9", "distance_m": 2023.0, "bpm": 147}
+{"type": "hr", "time": 1788000595.0, "bpm": 147}
+{"type": "fix", "time": 1788000596.0, "lat": 51.4778, "lon": 0.027727, "speed_kmh": 12.2, "sats": "9", "distance_m": 2026.4, "bpm": 148}
+{"type": "fix", "time": 1788000597.0, "lat": 51.4778, "lon": 0.027776, "speed_kmh": 12.2, "sats": "9", "distance_m": 2029.8, "bpm": 149}
+{"type": "fix", "time": 1788000598.0, "lat": 51.4778, "lon": 0.027826, "speed_kmh": 12.2, "sats": "9", "distance_m": 2033.2, "bpm": 150}
+{"type": "fix", "time": 1788000599.0, "lat": 51.4778, "lon": 0.027875, "speed_kmh": 12.2, "sats": "9", "distance_m": 2036.6, "bpm": 151}
+{"type": "fix", "time": 1788000600.0, "lat": 51.4778, "lon": 0.027924, "speed_kmh": 12.2, "sats": "9", "distance_m": 2040.0, "bpm": 152}
+{"type": "hr", "time": 1788000600.0, "bpm": 152}
+{"type": "stop", "time": 1788000601.0, "elapsed_s": 601, "distance_m": 2040.0}

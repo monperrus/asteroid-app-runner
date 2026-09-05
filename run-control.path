@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch for Runner start/stop commands
+
+[Path]
+PathModified=%h/.local/share/runs/command
+
+[Install]
+WantedBy=default.target
