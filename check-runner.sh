@@ -34,8 +34,10 @@ fi
 echo "  state: $(systemctl --user is-active run-recorder.service 2>&1)"
 
 echo "== session bus (this is what the app's play button uses) =="
+# LoadUnit, not GetUnit: GetUnit fails for a unit that is merely not loaded
+# right now, which reported a working session bus as broken.
 if busctl --user call org.freedesktop.systemd1 /org/freedesktop/systemd1 \
-        org.freedesktop.systemd1.Manager GetUnit s run-recorder.service \
+        org.freedesktop.systemd1.Manager LoadUnit s run-recorder.service \
         >/dev/null 2>&1; then
     say PASS "systemd1 reachable on the session bus"
 else
@@ -68,12 +70,33 @@ else
 fi
 
 echo "== position publisher (distance depends on it) =="
+nmea="${RUNNER_NMEA:-127.0.0.1:10110}"
+nmea_ok=0
+if [ -n "$nmea" ] && sentences=$(timeout 5 python3 -c '
+import socket, sys
+host, _, port = sys.argv[1].rpartition(":")
+try:
+    s = socket.create_connection((host or "127.0.0.1", int(port)), timeout=3)
+    s.settimeout(3)
+    print(s.recv(200).decode("ascii", "replace").splitlines()[0])
+except Exception as error:
+    sys.exit(str(error))
+' "$nmea" 2>/dev/null); then
+    say PASS "NMEA socket $nmea"
+    echo "  first sentence: $sentences"
+    nmea_ok=1
+else
+    echo "  no NMEA socket on $nmea (gps-nmea-daemon.service)"
+fi
+
 coords="${RUNNER_COORDS:-$HOME/.local/share/gps-face/coords}"
 if [ -s "$coords" ]; then
     say PASS "coordinate file $coords"
     echo "  coords: $(tr '\n' ' ' < "$coords" 2>/dev/null)"
+elif [ "$nmea_ok" -eq 1 ]; then
+    echo "  no coordinate file at $coords, but the NMEA socket covers it"
 else
-    say FAIL "no coordinate file at $coords — runs record HR but 0 distance"
+    say FAIL "no position source at all — runs record HR but 0 distance"
 fi
 
 echo "== heart rate sensor =="

@@ -70,8 +70,14 @@ ssh "$host" "
 
 echo "installed Runner (tile: Runner)"
 echo
-echo "distance needs a position publisher writing the coordinate file"
-echo "(see \"Position input\" in README.md):"
-ssh "$host" 'test -s ~/.local/share/gps-face/coords \
-    && echo "  coordinate file: present" \
-    || echo "  coordinate file: MISSING — runs record heart rate but 0 distance"'
+echo "distance needs a position publisher (see \"Position input\" in README.md):"
+ssh "$host" '
+    if timeout 3 python3 -c "
+import socket
+socket.create_connection((\"127.0.0.1\", 10110), timeout=2).close()" 2>/dev/null; then
+        echo "  NMEA socket 127.0.0.1:10110: present"
+    elif [ -s ~/.local/share/gps-face/coords ]; then
+        echo "  NMEA socket: absent, coordinate file: present (fallback)"
+    else
+        echo "  no position source — runs record heart rate but 0 distance"
+    fi'

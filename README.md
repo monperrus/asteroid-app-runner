@@ -23,6 +23,13 @@ the watch by `install-runner.sh`.
 Nothing is recorded until START is pressed. The button is inert for the first
 700 ms so the tap that opens the tile cannot start a run by itself.
 
+**Starting is a tap; stopping is a one-second hold.** The button reads `HOLD`
+while you press it, and a plain tap during a run answers "hold to stop" rather
+than doing anything. This is not decoration: on 2026-09-06 a single stray touch
+ended a 94-minute run, and because the only feedback was the word "stopped" it
+went unnoticed for eight minutes. The 700 ms arming timer does not help there —
+it fires once at launch and then stays armed for the rest of the session.
+
 ## Requirements
 
 - AsteroidOS (developed against nightlies on `sawfish`), with
@@ -59,6 +66,11 @@ Two device constraints shape the whole design:
 - **GPS needs uid 0.** A uid-1000 process on this watch gets the HAL loaded
   and a `SESSION_BEGIN`, then zero NMEA. Position therefore comes from a root
   service that publishes a small coordinate file, which the recorder reads.
+- **GPS is off by default.** That root service (`gps-nmea-daemon.service`) is
+  disabled and stopped; a run is the only thing that powers the receiver up.
+  The user unit starts it in `ExecStartPre` and stops it in `ExecStopPost`
+  (via `sudo`, the watch's `ceres` account has an empty password), so even a
+  crashed run can't leave the GPS burning battery.
 - **A QML app cannot spawn a process.** So recording is a systemd **user**
   unit, and the app reaches it two independent ways (both issued on every
   tap): `StartUnit`/`StopUnit` on systemd's session bus via `Nemo.DBus`, and
@@ -87,9 +99,17 @@ to stop it (the app reads the status file on launch, so it comes back green
 with the run's real elapsed time). From a shell,
 `systemctl --user stop run-recorder.service` stops it just as cleanly.
 
+With the screen blanked the watch suspends within seconds unless something
+holds it awake, and a suspended watch gets no NMEA and runs no recorder: a
+run on 2026-09-08 lost 10.5 of its 31 minutes in five gaps (the longest
+7 min). `gps-nmea-daemon` therefore holds a kernel wakelock for as long as it
+runs, i.e. for the run. The price, measured screen off: about 75 mA for the
+run, of which about 65 mA is staying awake and 10 mA the GPS
+(asteroid-sawfish-gps, "Power"), so a full battery records about 5 h.
+
 A forgotten run is capped at **6 h** (`RuntimeMaxSec=`): GPS plus the PPG
-sensor is the watch's heaviest drain. The cap sends the same SIGTERM as STOP,
-so the trace is still closed properly.
+sensor, on an awake watch, is the watch's heaviest drain. The cap sends the
+same SIGTERM as STOP, so the trace is still closed properly.
 
 ## Files
 
@@ -97,6 +117,7 @@ so the trace is still closed properly.
 |---|---|
 | `runner.qml` | the app: pace / distance / time / bpm and the START-STOP button |
 | `run-recorder.py` | the recorder, deployed as `~/.local/bin/run-recorder` |
+| `plot-runs.py` | renders traces onto an interactive OpenStreetMap page: speed as colour and as vectors |
 | `run-recorder.service` | systemd **user** unit the app starts and stops |
 | `run-control.sh` + `.path` + `.service` | the fallback start path: a `.path` unit turns `runs/command` into a `systemctl` call, with no polling daemon |
 | `qml-run-runner` | `/usr/bin/qml` plus the XHR file permissions and XDG/D-Bus fallbacks |
@@ -106,7 +127,26 @@ so the trace is still closed properly.
 
 ## Position input
 
-The recorder reads one file, rewritten by a publisher of your choice:
+Two sources, tried in that order.
+
+**NMEA over TCP (preferred).** The recorder connects to `127.0.0.1:10110` —
+the IANA port for NMEA-0183 — and parses `$..RMC` / `$..GGA`. This is the same
+interface Qt's positioning plugin reads, so one publisher serves this app and
+any stock QML app on the device:
+
+```qml
+PositionSource {
+    name: "nmea"
+    PluginParameter { name: "nmea.source"; value: "socket://127.0.0.1:10110" }
+}
+```
+
+Set `RUNNER_NMEA` to another `host:port`, or to the empty string to disable it.
+Nothing listening is not an error: the recorder retries every 10 s and uses the
+fallback meanwhile.
+
+**A coordinate file (fallback).** One file, rewritten by a publisher of your
+choice:
 
 ```
 <fixed 0|1> <latitude> <longitude>
@@ -115,10 +155,12 @@ The recorder reads one file, rewritten by a publisher of your choice:
 ```
 
 Default path `~/.local/share/gps-face/coords`, overridable with
-`RUNNER_COORDS`. Anything that writes those three lines works — on `sawfish`
-it is a root service scraping NMEA from the GPS HAL, since uid 1000 cannot.
-The recorder tolerates a missing, empty or half-written file: it simply
-records no position for that second.
+`RUNNER_COORDS`. Anything that writes those three lines works. The recorder
+tolerates a missing, empty or half-written file: it simply records no position
+for that second.
+
+Either way a **root** publisher is needed on `sawfish`: the GPS HAL only
+streams for uid 0, so a uid-1000 process cannot drive the receiver itself.
 
 `RUNNER_RUNS_DIR` likewise moves the output directory, which is what makes the
 recorder runnable on a desktop for testing.
@@ -128,8 +170,11 @@ recorder runnable on a desktop for testing.
 Under `~/.local/share/runs/`:
 
 - **`<YYYYmmdd-HHMMSS>.jsonl`** — one run, one JSON object per line:
-  `start`, then `fix` (lat, lon, GPS speed, satellites, cumulative distance,
-  current bpm) and `hr` records, then `stop` with the totals.
+  `start`, GPS-acquisition changes (`gps`: source, fixed/no-fix, satellites),
+  then `fix` (lat, lon, GPS speed, satellites, cumulative distance, current
+  bpm) and `hr` records, then `stop` with the totals. A trace with zero fixes
+  therefore distinguishes an unavailable publisher from a receiver that had
+  no satellite solution.
   `latest.jsonl` symlinks the most recent run.
 - **`current`** — live status, rewritten atomically every second; the app's
   only input:
@@ -171,7 +216,15 @@ it. A summary that showed distance alone would report that as a run.
 ## Measurement details
 
 - **Distance** — haversine between consecutive fixes, counting a step only if
-  it is ≥ 3 m (below that is receiver noise) and implies ≤ 12 m/s.
+  it is ≥ 3 m (below that is receiver noise), implies ≤ 12 m/s, and the fix's
+  HDOP is ≤ 5: the first fixes after a start can come from 3–5 satellites at
+  HDOP 4–17 and jump tens of metres. Every fix is still recorded, with its
+  `hdop`; only the sum skips poor ones.
+- **First fix** — `gps-nmea-daemon` injects public GPS broadcast ephemeris
+  at start (fetched over the watch's network), so a start without recent
+  orbit data fixes in about 5 s instead of 30 s to minutes; a hot start takes
+  about 1 s ([asteroid-sawfish-gps](https://github.com/monperrus/asteroid-sawfish-gps)).
+  Without network it falls back to the plain start.
 - **Pace** — over a trailing 60 s window, not the whole run, so it reacts on
   the wrist; `--:--` until the window holds ≥ 20 m.
 - **Heart rate** — sensorfw `local.HrmSensor` on the system bus, polled every

@@ -69,6 +69,9 @@ Window {
         // window; without this the launch itself would start a run. The button
         // shows itself as inactive until it is armed.
         property bool armed: false
+        // Set when the button is tapped while running, so the UI can say why
+        // nothing happened. Stopping needs a hold.
+        property double hintUntil: 0
 
         Timer {
             interval: 700
@@ -100,8 +103,13 @@ Window {
         }
 
         function stateText() {
-            if (running)
-                return ""
+            if (nowSec < hintUntil)
+                return "hold to stop"
+            if (running) {
+                if (fixed)
+                    return "GPS " + (sats === "-" ? "fixed" : sats + " sats")
+                return sats === "-" ? "GPS unavailable" : "no GPS fix \u00b7 " + sats + " sats"
+            }
             return sawRun ? "stopped" : "ready"
         }
 
@@ -231,6 +239,15 @@ Window {
         }
 
         // Keep the screen alive while recording; let it blank when idle.
+        //
+        // Note this is currently a no-op on AsteroidOS: mce refuses a display
+        // blanking pause while the touchscreen lock is on, and lipstick's
+        // unlockScreen() never tells mce it unlocked, so the tklock is always
+        // on from mce's point of view. The screen blanks ~30 s into a run and
+        // a double-tap wakes it. That is the cheaper behaviour anyway -- the
+        // display, not GPS+PPG, is most of what a run costs (battery-tests.md
+        // run 5) -- so this is left as the statement of intent it is, and will
+        // start working if lipstick is fixed.
         DisplayBlanking { preventBlanking: app.running }
 
         // --- UI ------------------------------------------------------------------
@@ -306,7 +323,7 @@ Window {
                 Label {
                     text: app.stateText()
                     font.pixelSize: Dims.l(7)
-                    color: app.running && app.fixed ? "#7ED321" : "#7A7A7A"
+                    color: app.running ? (app.fixed ? "#7ED321" : "#FFB300") : "#7A7A7A"
                 }
             }
 
@@ -340,7 +357,7 @@ Window {
 
             Label {
                 anchors.centerIn: parent
-                text: app.running ? "STOP" : "START"
+                text: app.running ? (tap.pressed ? "HOLD" : "STOP") : "START"
                 font.pixelSize: Dims.l(9)
                 font.styleName: "Medium"
                 color: "white"
@@ -350,7 +367,34 @@ Window {
                 id: tap
                 anchors.fill: parent
                 enabled: app.armed
-                onClicked: app.running ? app.stopRun() : app.startRun()
+
+                // Starting is one tap; stopping needs a deliberate hold.
+                // On 2026-09-06 a single stray touch ended a 94-minute run at
+                // 13:41:36 -- the journal shows both halves of stopRun(), so it
+                // was a real click, not a crash -- and the only feedback was the
+                // word "stopped", so it went unnoticed. `armed` does not help
+                // here: it is a one-shot 700 ms timer that only guards the tap
+                // which launched the tile.
+                pressAndHoldInterval: 1000
+                property bool heldFired: false
+
+                onPressed: heldFired = false
+                onPressAndHold: {
+                    if (!app.running)
+                        return
+                    heldFired = true
+                    app.stopRun()
+                }
+                onClicked: {
+                    // Whether Qt suppresses clicked after pressAndHold has
+                    // varied between versions; do not depend on it.
+                    if (heldFired)
+                        return
+                    if (app.running)
+                        app.hintUntil = app.nowSec + 2
+                    else
+                        app.startRun()
+                }
             }
         }
     }

@@ -4,7 +4,15 @@ After=sensorfwd.service
 
 [Service]
 Type=simple
+# GPS is off by default to save power; a run is the only thing that
+# activates it. The daemon is a *system* unit (root, holds the UART/HAL), so
+# this user unit toggles it through sudo; the watch's `ceres` account has an
+# empty password, so feeding it one empty line is enough (`sudo -n` would
+# fail: sudo still counts the empty password as "password required").
+ExecStartPre=/bin/sh -c 'echo "" | sudo -S systemctl start gps-nmea-daemon.service'
 ExecStart=%h/.local/bin/run-recorder
+# Backstop: whatever happens to the run, the GPS daemon goes down with it.
+ExecStopPost=/bin/sh -c 'echo "" | sudo -S systemctl stop gps-nmea-daemon.service 2>/dev/null || true'
 Restart=no
 # The app stops the run with StopUnit; give the recorder time to close the
 # trace and write the final status line.
