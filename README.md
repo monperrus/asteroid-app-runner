@@ -104,8 +104,10 @@ holds it awake, and a suspended watch gets no NMEA and runs no recorder: a
 run on 2026-09-08 lost 10.5 of its 31 minutes in five gaps (the longest
 7 min). `gps-nmea-daemon` therefore holds a kernel wakelock for as long as it
 runs, i.e. for the run. The price, measured screen off: about 75 mA for the
-run, of which about 65 mA is staying awake and 10 mA the GPS
-(asteroid-sawfish-gps, "Power"), so a full battery records about 5 h.
+run, about 5 h on a full battery (asteroid-sawfish-gps, "Power"; how much of
+it is the receiver is being measured again). When the run stops, the daemon
+switches the receiver off in the sensor hub: before 2026-11-30 it stayed on
+and kept the watch from sleeping, about 80 mA, after every run.
 
 A forgotten run is capped at **6 h** (`RuntimeMaxSec=`): GPS plus the PPG
 sensor, on an awake watch, is the watch's heaviest drain. The cap sends the
