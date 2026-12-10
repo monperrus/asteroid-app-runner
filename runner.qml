@@ -23,7 +23,6 @@
 import QtQuick
 import QtQuick.Window
 import org.asteroid.controls
-import Nemo.KeepAlive
 import Nemo.DBus 2.0
 
 Window {
@@ -238,17 +237,9 @@ Window {
                 })
         }
 
-        // Keep the screen alive while recording; let it blank when idle.
-        //
-        // Note this is currently a no-op on AsteroidOS: mce refuses a display
-        // blanking pause while the touchscreen lock is on, and lipstick's
-        // unlockScreen() never tells mce it unlocked, so the tklock is always
-        // on from mce's point of view. The screen blanks ~30 s into a run and
-        // a double-tap wakes it. That is the cheaper behaviour anyway -- the
-        // display, not GPS+PPG, is most of what a run costs (battery-tests.md
-        // run 5) -- so this is left as the statement of intent it is, and will
-        // start working if lipstick is fixed.
-        DisplayBlanking { preventBlanking: app.running }
+        // No blanking pause: during a run the screen blanks as it does when idle,
+        // and a press on the button wakes it on this page. The display, not
+        // GPS+PPG, is most of what a run costs (battery-tests.md run 5).
 
         // --- UI ------------------------------------------------------------------
         Column {

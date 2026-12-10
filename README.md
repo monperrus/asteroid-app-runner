@@ -99,6 +99,10 @@ to stop it (the app reads the status file on launch, so it comes back green
 with the run's real elapsed time). From a shell,
 `systemctl --user stop run-recorder.service` stops it just as cleanly.
 
+The app never holds the screen on: during a run it blanks as it does when
+idle, and a press on the button wakes it on the run's page. The display is
+the largest part of what a run costs.
+
 With the screen blanked the watch suspends within seconds unless something
 holds it awake, and a suspended watch gets no NMEA and runs no recorder: a
 run on 2026-09-08 lost 10.5 of its 31 minutes in five gaps (the longest
