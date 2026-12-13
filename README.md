@@ -100,8 +100,11 @@ with the run's real elapsed time). From a shell,
 `systemctl --user stop run-recorder.service` stops it just as cleanly.
 
 The app never holds the screen on: during a run it blanks as it does when
-idle, and a press on the button wakes it on the run's page. The display is
-the largest part of what a run costs.
+idle. The display is the largest part of what a run costs. The launcher,
+however, closes the foreground app 5 s after the screen goes off
+(asteroid-launcher `compositor.qml`, `delayTimer`), so a press on the button
+wakes the watch on the watchface, not on the run: reopen the Runner tile to
+see the run, which kept recording (2026-12-13).
 
 With the screen blanked the watch suspends within seconds unless something
 holds it awake, and a suspended watch gets no NMEA and runs no recorder: a

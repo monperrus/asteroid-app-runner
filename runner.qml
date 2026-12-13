@@ -237,9 +237,10 @@ Window {
                 })
         }
 
-        // No blanking pause: during a run the screen blanks as it does when idle,
-        // and a press on the button wakes it on this page. The display, not
-        // GPS+PPG, is most of what a run costs (battery-tests.md run 5).
+        // No blanking pause: during a run the screen blanks as it does when idle.
+        // The display, not GPS+PPG, is most of what a run costs (battery-tests.md
+        // run 5). The launcher closes this app 5 s after the screen goes off, so
+        // a wake shows the watchface; the run goes on in run-recorder.service.
 
         // --- UI ------------------------------------------------------------------
         Column {
