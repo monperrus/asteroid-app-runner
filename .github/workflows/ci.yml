@@ -15,7 +15,7 @@ jobs:
           python-version: "3.12"
       - run: pip install pytest pytest-cov ruff mypy
       - run: ruff check .
-      - run: mypy run-recorder.py run-stats.py
+      - run: mypy run-recorder.py run-stats.py mapmatch-run.py
       - run: pytest --cov=. --cov-report=term-missing
 
   shell:

@@ -107,9 +107,12 @@ With the screen blanked the watch suspends within seconds unless something
 holds it awake, and a suspended watch gets no NMEA and runs no recorder: a
 run on 2026-09-08 lost 10.5 of its 31 minutes in five gaps (the longest
 7 min). `gps-nmea-daemon` therefore holds a kernel wakelock for as long as it
-runs, i.e. for the run. The price, measured screen off: about 75 mA for the
-run, about 5 h on a full battery (asteroid-sawfish-gps, "Power"; how much of
-it is the receiver is being measured again). When the run stops, the daemon
+runs, i.e. for the run. The price, by the coulomb counter on a 25-min outdoor
+run (2026-12-13, GPS and heart rate, battery at 14 °C at the end): about
+51 mA with the screen off and 80 mA in the first minutes with it on, 55 mA
+over the run, some 7.5 h on a full battery. (asteroid-sawfish-gps, "Power",
+measured about 75 mA on 2026-11-29, before the receiver was switched off
+between sessions.) When the run stops, the daemon
 switches the receiver off in the sensor hub: before 2026-11-30 it stayed on
 and kept the watch from sleeping, about 80 mA, after every run.
 
@@ -130,6 +133,7 @@ same SIGTERM as STOP, so the trace is still closed properly.
 | `install-runner.sh` | host installer (`--remove` to uninstall) |
 | `check-runner.sh` | on-watch diagnostic, PASS/FAIL per link |
 | `run-stats.py` | host-side summary of a recorded trace |
+| `mapmatch-run.py` | host-side: the run's length on the map, its trace matched onto OpenStreetMap ways, next to the recorded and speed-integrated distances |
 
 ## Position input
 
@@ -219,6 +223,25 @@ distance on purpose: with 1–2 satellites indoors, a watch lying still still
 accumulates several hundred metres an hour of GPS drift, and the recorder sums
 it. A summary that showed distance alone would report that as a run.
 
+To check the distance against the map, match the trace onto OpenStreetMap
+ways (this sends the run's bounding box to openstreetmap.org; `--save-osm`
+then `--osm FILE` work offline):
+
+```sh
+./mapmatch-run.py latest.jsonl       # --json, --every S (default 10 s between fixes)
+```
+
+```
+   on the map  4.40 km  (141/141 fixes on a way, one per 10 s)
+     recorded  4.25 km  -3.3 %
+  GPS speed×t  3.83 km  -12.8 %
+```
+
+The matcher is a hidden Markov model (Newson & Krumm 2009): fixes lie near a
+way, and consecutive fixes are joined by a route about as long as the straight
+line between them. On fictional street grids with 5 m of noise, including a
+sidewalk 8 m from its road, it is within 3 % of the true length (tests).
+
 ## Measurement details
 
 - **Distance** — haversine between consecutive fixes, counting a step only if
@@ -256,7 +279,7 @@ parts are stdlib-only and tested on the host:
 pip install pytest ruff mypy
 pytest            # unit tests, no watch needed
 ruff check .
-mypy run-recorder.py run-stats.py
+mypy run-recorder.py run-stats.py mapmatch-run.py
 ```
 
 CI runs those plus `shellcheck` and `systemd-analyze verify` on the units.
@@ -277,8 +300,10 @@ Two hard-won QML notes for anyone writing an AsteroidOS app:
 Verified on the watch: recorder start/stop through both paths, trace and final
 `stop` record on SIGTERM, live heart-rate streaming, recording surviving the
 app being closed and resuming on reopen, and the app's own error states
-(`no fix`, `recorder stalled`). Distance and pace are still to be confirmed
-against a reference over a real outdoor run.
+(`no fix`, `recorder stalled`). Distance, against the map: a 25-min run on
+2026-12-13 recorded 4.25 km for 4.40 km of matched route (−3.3 %), while the
+receiver's speed integrated over time gave 3.83 km (−12.8 %), so the recorder
+sums positions rather than speeds.
 
 ## License
 
